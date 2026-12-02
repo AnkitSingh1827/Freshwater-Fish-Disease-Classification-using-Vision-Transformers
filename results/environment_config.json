@@ -1,0 +1,13 @@
+{
+    "project_name": "Fish_Disease_Classification_GWO",
+    "seed": 42,
+    "image_size": 224,
+    "train_ratio_within_labeled_training_data": 0.85,
+    "validation_ratio_within_labeled_training_data": 0.15,
+    "max_epochs": 100,
+    "early_stopping_patience": 8,
+    "gwo_population": 16,
+    "gwo_iterations": 25,
+    "device": "cuda",
+    "project_root": "C:\\Users\\ankit\\Downloads\\Fish_Disease_Classification_GWO_VSCode\\Fish_Disease_Classification_GWO"
+}

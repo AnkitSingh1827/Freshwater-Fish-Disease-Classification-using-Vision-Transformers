@@ -1,0 +1,7 @@
+{
+  "best_model_key": "swin_tiny",
+  "display_name": "Swin-Tiny",
+  "val_macro_f1": 0.9805,
+  "val_accuracy": 0.9803,
+  "selection_criterion": "Validation Macro-F1 (test set untouched)"
+}

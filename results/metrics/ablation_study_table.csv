@@ -1,0 +1,10 @@
+Study,Variant,Features,Val Macro-F1,Test Macro-F1
+1. Backbone,ViT-B/16 (Original),768-D E2E,0.974,0.7641
+1. Backbone,Swin-Tiny (Original),768-D E2E,0.9805,0.7901
+1. Backbone,DeiT-Small (Original),384-D E2E,0.974,0.7979
+2. Segmentation,Swin-Tiny + SAM2 Segmented,768-D E2E,0.915,
+3. Feature Selection,Without BGWO (All Ridge),768,0.9675,
+3. Feature Selection,Random Subset (10-run mean),341,0.9734,
+3. Feature Selection,With BGWO (Ridge Probe),341,0.9672,
+4. Final Model,Swin-Tiny + BGWO + MLP (2-TTA),341/768,0.9738,0.794
+4. Final Model,3-Transformer + BGWO Ensemble (4-TTA Multi-Res),341/768 + Aux,0.9738,0.8237

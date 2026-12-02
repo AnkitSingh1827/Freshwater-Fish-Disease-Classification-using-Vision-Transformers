@@ -1,0 +1,8 @@
+Class,DeiT-Small,Swin-Tiny,ViT-B/16
+Bacterial Red disease,0.9545,0.9545,0.9333
+Bacterial diseases - Aeromoniasis,0.9545,0.9545,0.9545
+Bacterial gill disease,1.0,1.0,0.9778
+Fungal diseases Saprolegniasis,0.9524,0.9767,1.0
+Healthy Fish,1.0,1.0,1.0
+Parasitic diseases,0.9565,1.0,0.9524
+Viral diseases White tail disease,1.0,0.9778,1.0

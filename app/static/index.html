@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaVision ViT-GWO — Freshwater Fish Disease Diagnostic Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="bg-mesh"></div>
+
+  <!-- Top Navigation & Model Status Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true">🐟</div>
+      <div>
+        <h1>AquaVision <span class="accent">ViT-GWO</span></h1>
+        <p class="subtitle">Vision Transformers + SAM2 + Binary Grey Wolf Optimization</p>
+      </div>
+    </div>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="diagnose" role="tab">🔬 Live Diagnosis</button>
+      <button class="tab-btn" data-tab="batch" role="tab">📦 Batch Screening</button>
+      <button class="tab-btn" data-tab="research" role="tab">📊 Research &amp; Benchmarks</button>
+    </nav>
+
+    <div class="status-pill" id="statusPill">
+      <span class="dot loading"></span>
+      <span id="statusText">Loading Final Model...</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: LIVE SINGLE-IMAGE DIAGNOSIS -->
+    <section id="tab-diagnose" class="tab-panel active">
+      <div class="hero-strip">
+        <div class="hero-copy">
+          <span class="eyebrow">AI Aquaculture Diagnostic Decision-Support</span>
+          <h2>Instant Freshwater Fish Disease Detection &amp; Visual Explainability</h2>
+          <p>
+            Powered by your frozen <strong>3-Transformer + BGWO Ensemble</strong>
+            (<code>Swin-Tiny + BGWO-MLP</code>, <code>ViT-B/16</code>, <code>DeiT-Small</code>)
+            with <strong>4-View Multi-Resolution TTA</strong>, <strong>Grad-CAM++</strong> lesion localization,
+            and optional <strong>SAM2-Tiny</strong> foreground segmentation.
+          </p>
+        </div>
+        <div class="hero-stats" id="heroStats">
+          <div class="stat-chip"><span class="stat-val" id="kpiAcc">82.57%</span><span class="stat-lbl">Held-Out Test Acc</span></div>
+          <div class="stat-chip"><span class="stat-val" id="kpiAuc">0.9725</span><span class="stat-lbl">Macro ROC-AUC</span></div>
+          <div class="stat-chip"><span class="stat-val" id="kpiBgwo">341 / 768</span><span class="stat-lbl">BGWO Features</span></div>
+          <div class="stat-chip"><span class="stat-val" id="kpiDevice">CUDA GPU</span><span class="stat-lbl">Active Runtime</span></div>
+        </div>
+      </div>
+
+      <div class="diag-grid">
+        <!-- Left Input Card -->
+        <div class="card input-card">
+          <div class="card-header">
+            <h3>1. Upload Fish Image</h3>
+            <span class="mono-tag">JPG · PNG · WEBP</span>
+          </div>
+
+          <div class="dropzone" id="dropzone">
+            <input type="file" id="fileInput" accept="image/*" hidden />
+            <div id="dropPrompt" class="drop-prompt">
+              <div class="upload-icon">📤</div>
+              <p class="drop-title">Drag &amp; drop a fish photo here</p>
+              <p class="drop-sub">or <span class="link-like">browse from computer</span></p>
+            </div>
+            <div id="previewWrap" class="preview-wrap hidden">
+              <img id="previewImg" alt="Selected fish image preview" />
+              <button type="button" class="clear-btn" id="clearImgBtn" title="Choose another image">✕ Change</button>
+            </div>
+          </div>
+
+          <div class="options-box">
+            <label class="toggle-row">
+              <span>
+                <strong>4-View Multi-Res TTA</strong>
+                <small>Boosts cross-resolution generalization</small>
+              </span>
+              <input type="checkbox" id="optTta" checked />
+            </label>
+            <label class="toggle-row">
+              <span>
+                <strong>Grad-CAM++ Explainability</strong>
+                <small>Highlights disease-relevant regions</small>
+              </span>
+              <input type="checkbox" id="optGradcam" checked />
+            </label>
+            <label class="toggle-row">
+              <span>
+                <strong>SAM2 Foreground Cutout</strong>
+                <small>Isolates fish body via SAM2-Tiny</small>
+              </span>
+              <input type="checkbox" id="optSam2" />
+            </label>
+          </div>
+
+          <button type="button" id="analyzeBtn" class="primary-btn" disabled>
+            <span class="btn-spinner hidden" id="analyzeSpinner"></span>
+            <span id="analyzeBtnText">⚡ Analyze Fish Image</span>
+          </button>
+
+          <div class="samples-section">
+            <div class="samples-head">
+              <h4>Or Try Real Unseen Test Samples (7 Classes)</h4>
+              <span class="hint">1-click auto diagnose</span>
+            </div>
+            <div class="samples-grid" id="samplesGrid">
+              <div class="sample-skeleton">Loading test samples...</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Diagnostic Output Card -->
+        <div class="card result-card" id="resultCard">
+          <div id="emptyResult" class="empty-result">
+            <div class="pulse-ring">🔬</div>
+            <h3>Ready for Diagnosis</h3>
+            <p>Upload any freshwater fish image or click one of the 7 unseen test samples on the left to inspect predictions, confidence scores, ensemble consensus, and Grad-CAM++ overlays.</p>
+          </div>
+
+          <div id="filledResult" class="filled-result hidden">
+            <div class="pred-banner">
+              <div>
+                <div class="badge-row">
+                  <span class="severity-badge" id="severityBadge">—</span>
+                  <span class="meta-pill" id="ttaMetaPill">4-View Multi-Res TTA</span>
+                  <span class="meta-pill" id="latencyPill">0 ms</span>
+                </div>
+                <h2 class="pred-title" id="predClass">—</h2>
+                <p class="file-meta" id="fileMeta">—</p>
+              </div>
+              <div class="conf-box">
+                <div class="conf-num" id="predConf">0%</div>
+                <div class="conf-lbl">Confidence</div>
+              </div>
+            </div>
+
+            <div class="guidance-box" id="guidanceBox">
+              <div class="guidance-item">
+                <strong>Observed Visual Cues:</strong>
+                <p id="guidanceSymptoms">—</p>
+              </div>
+              <div class="guidance-item">
+                <strong>Recommended Aquaculture Action:</strong>
+                <p id="guidanceAction">—</p>
+              </div>
+              <p class="disclaimer">Disclaimer: Research decision-support tool only; verify clinically before administering aquaculture therapeutics.</p>
+            </div>
+
+            <div class="probs-section">
+              <h4>Class Probability Distribution (All 7 Classes)</h4>
+              <div id="probBars" class="prob-bars"></div>
+            </div>
+
+            <div class="submodels-section" id="submodelsSection">
+              <h4>Ensemble Sub-Model Consensus</h4>
+              <div id="submodelCards" class="submodel-cards"></div>
+            </div>
+
+            <div class="visuals-section">
+              <h4>Visual Inspection &amp; Grad-CAM++ Explainability <small>(click any image to zoom)</small></h4>
+              <div class="visuals-grid" id="visualsGrid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: BATCH SCREENING -->
+    <section id="tab-batch" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Batch Multi-Image Screening</h3>
+            <p class="muted">Upload up to 25 fish images at once for rapid cohort health screening and CSV export.</p>
+          </div>
+          <div class="batch-actions">
+            <label class="toggle-inline">
+              <input type="checkbox" id="batchTta" checked /> 4-View TTA
+            </label>
+            <button type="button" id="batchUploadBtn" class="primary-btn compact">📁 Select Multiple Images</button>
+            <button type="button" id="exportCsvBtn" class="secondary-btn hidden">⬇ Export CSV</button>
+            <input type="file" id="batchInput" accept="image/*" multiple hidden />
+          </div>
+        </div>
+
+        <div id="batchStatus" class="batch-status hidden"></div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="batchTable">
+            <thead>
+              <tr>
+                <th>Preview</th>
+                <th>Filename</th>
+                <th>Predicted Class</th>
+                <th>Category</th>
+                <th>Confidence</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="batchTbody">
+              <tr><td colspan="6" class="empty-td">No images screened yet. Click "Select Multiple Images" to start.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: RESEARCH BENCHMARKS & ANALYTICS -->
+    <section id="tab-research" class="tab-panel">
+      <div class="research-grid">
+        <div class="card">
+          <h3>Final Model &amp; Transformer Comparison (Held-Out Test Set, n = 700)</h3>
+          <div class="table-wrap">
+            <table class="data-table" id="summaryTable"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Per-Class Held-Out Test Metrics (Final 4-TTA Ensemble)</h3>
+          <div class="table-wrap">
+            <table class="data-table" id="perClassTable"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Unified Ablation Study (Backbone · SAM2 · BGWO · Ensemble)</h3>
+          <div class="table-wrap">
+            <table class="data-table" id="ablationTable"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Image-Quality Robustness Evaluation (700 Test Images)</h3>
+          <div class="table-wrap">
+            <table class="data-table" id="robustnessTable"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card plots-card">
+        <h3>Publication-Quality Research Figures (Click Any Chart to Enlarge)</h3>
+        <div class="plots-gallery" id="plotsGallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose">✕</button>
+      <img id="lightboxImg" alt="Zoomed visual" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

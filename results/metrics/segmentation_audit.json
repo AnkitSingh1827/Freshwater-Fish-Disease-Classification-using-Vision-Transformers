@@ -1,0 +1,12 @@
+{
+  "segmentation_model": "SAM2-Tiny (ultralytics sam2_t.pt, zero-shot center+corner prompted)",
+  "total_images": 2450,
+  "method_counts": {
+    "cached": 2450
+  },
+  "fg_area_mean": 0.3749774019939608,
+  "fg_area_std": 0.18017193272083912,
+  "fg_area_min": 0.08089524872448979,
+  "fg_area_max": 0.9510722257653061,
+  "notes": "Zero-shot SAM2 masks were generated without ground-truth pixel annotations. Because some aquaculture images contain complex water/tank reflections or close-up gill crops where zero-shot masks may clip fins/lesions or include tank background, original full-frame images are retained as the primary baseline and segmented images are evaluated in a controlled ablation."
+}

@@ -1,0 +1,8 @@
+{
+  "backbone": "swin_tiny",
+  "original_val_acc": 0.9802631578947368,
+  "original_val_macro_f1": 0.9805161247021712,
+  "segmented_val_acc": 0.9144736842105263,
+  "segmented_val_macro_f1": 0.9150262660446108,
+  "selected_variant": "original"
+}

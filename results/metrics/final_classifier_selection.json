@@ -1,0 +1,9 @@
+{
+  "selected_classifier": "MLP (192-96, drop=0.45, wd=3e-2)",
+  "family": "RegularizedMLP",
+  "val_accuracy": 0.9737,
+  "val_macro_f1": 0.9738,
+  "baseline_transformer_val_macro_f1": 0.9805,
+  "xgboost_note": "XGBoost C-extension DLL is blocked by the host Windows Application Control policy; pure-NumPy RandomForestNP and PyTorch MLP/Logistic models were evaluated instead.",
+  "pipeline_checkpoint": "C:\\Users\\ankit\\Downloads\\Fish_Disease_Classification_GWO_VSCode\\Fish_Disease_Classification_GWO\\results\\checkpoints\\final_optimized_pipeline.pt"
+}

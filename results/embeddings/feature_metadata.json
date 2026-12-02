@@ -1,0 +1,17 @@
+{
+  "backbone": "swin_tiny",
+  "variant": "original",
+  "embedding_dim": 768,
+  "train_shape": [
+    877,
+    768
+  ],
+  "val_shape": [
+    152,
+    768
+  ],
+  "test_shape": [
+    700,
+    768
+  ]
+}

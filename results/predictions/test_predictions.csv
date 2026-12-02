@@ -1,0 +1,701 @@
+class_name,filename,processed_path,label_idx,pred_idx,pred_class,confidence,correct
+Bacterial Red disease,Bacterial Red disease (1).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (1)__jpeg.png,0,0,Bacterial Red disease,0.8083,True
+Bacterial Red disease,Bacterial Red disease (1).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (1)__jpg.png,0,1,Bacterial diseases - Aeromoniasis,0.3917,False
+Bacterial Red disease,Bacterial Red disease (1).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (1)__png.png,0,0,Bacterial Red disease,0.6679,True
+Bacterial Red disease,Bacterial Red disease (10).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (10)__jpg.png,0,0,Bacterial Red disease,0.5537,True
+Bacterial Red disease,Bacterial Red disease (11).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (11)__jpg.png,0,0,Bacterial Red disease,0.9231,True
+Bacterial Red disease,Bacterial Red disease (116).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (116)__jpg.png,0,0,Bacterial Red disease,0.9219,True
+Bacterial Red disease,Bacterial Red disease (117).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (117)__jpg.png,0,0,Bacterial Red disease,0.9278,True
+Bacterial Red disease,Bacterial Red disease (12).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (12)__jpg.png,0,0,Bacterial Red disease,0.6771,True
+Bacterial Red disease,Bacterial Red disease (129).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (129)__jpg.png,0,4,Healthy Fish,0.6008,False
+Bacterial Red disease,Bacterial Red disease (13).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (13)__jpg.png,0,6,Viral diseases White tail disease,0.4736,False
+Bacterial Red disease,Bacterial Red disease (130).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (130)__jpg.png,0,0,Bacterial Red disease,0.7916,True
+Bacterial Red disease,Bacterial Red disease (14).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (14)__jpg.png,0,0,Bacterial Red disease,0.3931,True
+Bacterial Red disease,Bacterial Red disease (143).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (143)__jpg.png,0,0,Bacterial Red disease,0.8928,True
+Bacterial Red disease,Bacterial Red disease (15).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (15)__jpg.png,0,0,Bacterial Red disease,0.5812,True
+Bacterial Red disease,Bacterial Red disease (152).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (152)__jpg.png,0,0,Bacterial Red disease,0.8692,True
+Bacterial Red disease,Bacterial Red disease (16).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (16)__jpg.png,0,0,Bacterial Red disease,0.8024,True
+Bacterial Red disease,Bacterial Red disease (17).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (17)__jpg.png,0,0,Bacterial Red disease,0.7983,True
+Bacterial Red disease,Bacterial Red disease (18).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (18)__jpg.png,0,0,Bacterial Red disease,0.6452,True
+Bacterial Red disease,Bacterial Red disease (19).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (19)__jpg.png,0,0,Bacterial Red disease,0.9199,True
+Bacterial Red disease,Bacterial Red disease (2).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (2)__jpeg.png,0,0,Bacterial Red disease,0.8297,True
+Bacterial Red disease,Bacterial Red disease (2).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (2)__jpg.png,0,0,Bacterial Red disease,0.6134,True
+Bacterial Red disease,Bacterial Red disease (2).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (2)__png.png,0,0,Bacterial Red disease,0.7987,True
+Bacterial Red disease,Bacterial Red disease (20).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (20)__jpg.png,0,0,Bacterial Red disease,0.9495,True
+Bacterial Red disease,Bacterial Red disease (21).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (21)__jpg.png,0,0,Bacterial Red disease,0.9116,True
+Bacterial Red disease,Bacterial Red disease (22).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (22)__jpg.png,0,0,Bacterial Red disease,0.8723,True
+Bacterial Red disease,Bacterial Red disease (23).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (23)__jpg.png,0,0,Bacterial Red disease,0.9436,True
+Bacterial Red disease,Bacterial Red disease (24).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (24)__jpg.png,0,4,Healthy Fish,0.5933,False
+Bacterial Red disease,Bacterial Red disease (25).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (25)__jpg.png,0,0,Bacterial Red disease,0.8881,True
+Bacterial Red disease,Bacterial Red disease (26).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (26)__jpg.png,0,0,Bacterial Red disease,0.8702,True
+Bacterial Red disease,Bacterial Red disease (27).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (27)__jpg.png,0,0,Bacterial Red disease,0.598,True
+Bacterial Red disease,Bacterial Red disease (28).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (28)__jpg.png,0,0,Bacterial Red disease,0.931,True
+Bacterial Red disease,Bacterial Red disease (29).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (29)__jpg.png,0,0,Bacterial Red disease,0.8227,True
+Bacterial Red disease,Bacterial Red disease (3).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (3)__jpeg.png,0,0,Bacterial Red disease,0.8437,True
+Bacterial Red disease,Bacterial Red disease (3).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (3)__jpg.png,0,0,Bacterial Red disease,0.792,True
+Bacterial Red disease,Bacterial Red disease (3).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (3)__png.png,0,0,Bacterial Red disease,0.9265,True
+Bacterial Red disease,Bacterial Red disease (30).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (30)__jpg.png,0,0,Bacterial Red disease,0.792,True
+Bacterial Red disease,Bacterial Red disease (31).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (31)__jpg.png,0,0,Bacterial Red disease,0.922,True
+Bacterial Red disease,Bacterial Red disease (32).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (32)__jpg.png,0,0,Bacterial Red disease,0.7352,True
+Bacterial Red disease,Bacterial Red disease (33).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (33)__jpg.png,0,0,Bacterial Red disease,0.8668,True
+Bacterial Red disease,Bacterial Red disease (34).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (34)__jpg.png,0,4,Healthy Fish,0.5534,False
+Bacterial Red disease,Bacterial Red disease (35).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (35)__jpg.png,0,1,Bacterial diseases - Aeromoniasis,0.3358,False
+Bacterial Red disease,Bacterial Red disease (36).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (36)__jpg.png,0,1,Bacterial diseases - Aeromoniasis,0.7703,False
+Bacterial Red disease,Bacterial Red disease (37).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (37)__jpg.png,0,1,Bacterial diseases - Aeromoniasis,0.3613,False
+Bacterial Red disease,Bacterial Red disease (38).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (38)__jpg.png,0,1,Bacterial diseases - Aeromoniasis,0.6102,False
+Bacterial Red disease,Bacterial Red disease (39).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (39)__jpg.png,0,0,Bacterial Red disease,0.7374,True
+Bacterial Red disease,Bacterial Red disease (4).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (4)__jpeg.png,0,0,Bacterial Red disease,0.5977,True
+Bacterial Red disease,Bacterial Red disease (4).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (4)__jpg.png,0,0,Bacterial Red disease,0.916,True
+Bacterial Red disease,Bacterial Red disease (4).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (4)__png.png,0,0,Bacterial Red disease,0.8482,True
+Bacterial Red disease,Bacterial Red disease (40).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (40)__jpg.png,0,0,Bacterial Red disease,0.3253,True
+Bacterial Red disease,Bacterial Red disease (41).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (41)__jpg.png,0,4,Healthy Fish,0.4161,False
+Bacterial Red disease,Bacterial Red disease (42).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (42)__jpg.png,0,4,Healthy Fish,0.5369,False
+Bacterial Red disease,Bacterial Red disease (43).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (43)__jpg.png,0,4,Healthy Fish,0.3498,False
+Bacterial Red disease,Bacterial Red disease (44).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (44)__jpg.png,0,5,Parasitic diseases,0.2859,False
+Bacterial Red disease,Bacterial Red disease (45).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (45)__jpg.png,0,0,Bacterial Red disease,0.9012,True
+Bacterial Red disease,Bacterial Red disease (46).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (46)__jpg.png,0,0,Bacterial Red disease,0.8761,True
+Bacterial Red disease,Bacterial Red disease (47).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (47)__jpg.png,0,0,Bacterial Red disease,0.9144,True
+Bacterial Red disease,Bacterial Red disease (48).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (48)__jpg.png,0,0,Bacterial Red disease,0.8889,True
+Bacterial Red disease,Bacterial Red disease (49).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (49)__jpg.png,0,0,Bacterial Red disease,0.9055,True
+Bacterial Red disease,Bacterial Red disease (5).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (5)__jpeg.png,0,0,Bacterial Red disease,0.8396,True
+Bacterial Red disease,Bacterial Red disease (5).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (5)__jpg.png,0,0,Bacterial Red disease,0.8133,True
+Bacterial Red disease,Bacterial Red disease (5).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (5)__png.png,0,0,Bacterial Red disease,0.8769,True
+Bacterial Red disease,Bacterial Red disease (50).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (50)__jpg.png,0,0,Bacterial Red disease,0.882,True
+Bacterial Red disease,Bacterial Red disease (51).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (51)__jpg.png,0,0,Bacterial Red disease,0.8351,True
+Bacterial Red disease,Bacterial Red disease (52).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (52)__jpg.png,0,0,Bacterial Red disease,0.9112,True
+Bacterial Red disease,Bacterial Red disease (53).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (53)__jpg.png,0,0,Bacterial Red disease,0.9333,True
+Bacterial Red disease,Bacterial Red disease (54).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (54)__jpg.png,0,0,Bacterial Red disease,0.7848,True
+Bacterial Red disease,Bacterial Red disease (55).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (55)__jpg.png,0,0,Bacterial Red disease,0.8707,True
+Bacterial Red disease,Bacterial Red disease (56).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (56)__jpg.png,0,0,Bacterial Red disease,0.9214,True
+Bacterial Red disease,Bacterial Red disease (57).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (57)__jpg.png,0,0,Bacterial Red disease,0.9254,True
+Bacterial Red disease,Bacterial Red disease (58).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (58)__jpg.png,0,0,Bacterial Red disease,0.928,True
+Bacterial Red disease,Bacterial Red disease (59).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (59)__jpg.png,0,0,Bacterial Red disease,0.903,True
+Bacterial Red disease,Bacterial Red disease (6).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (6)__jpeg.png,0,0,Bacterial Red disease,0.656,True
+Bacterial Red disease,Bacterial Red disease (6).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (6)__jpg.png,0,4,Healthy Fish,0.2583,False
+Bacterial Red disease,Bacterial Red disease (6).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (6)__png.png,0,0,Bacterial Red disease,0.689,True
+Bacterial Red disease,Bacterial Red disease (60).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (60)__jpg.png,0,0,Bacterial Red disease,0.9325,True
+Bacterial Red disease,Bacterial Red disease (61).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (61)__jpg.png,0,0,Bacterial Red disease,0.495,True
+Bacterial Red disease,Bacterial Red disease (62).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (62)__jpg.png,0,0,Bacterial Red disease,0.6094,True
+Bacterial Red disease,Bacterial Red disease (63).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (63)__jpg.png,0,0,Bacterial Red disease,0.8294,True
+Bacterial Red disease,Bacterial Red disease (64).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (64)__jpg.png,0,0,Bacterial Red disease,0.7239,True
+Bacterial Red disease,Bacterial Red disease (65).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (65)__jpg.png,0,0,Bacterial Red disease,0.5486,True
+Bacterial Red disease,Bacterial Red disease (66).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (66)__jpg.png,0,0,Bacterial Red disease,0.4476,True
+Bacterial Red disease,Bacterial Red disease (67).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (67)__jpg.png,0,0,Bacterial Red disease,0.4643,True
+Bacterial Red disease,Bacterial Red disease (68).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (68)__jpg.png,0,0,Bacterial Red disease,0.4624,True
+Bacterial Red disease,Bacterial Red disease (69).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (69)__jpg.png,0,6,Viral diseases White tail disease,0.7945,False
+Bacterial Red disease,Bacterial Red disease (7).jpeg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (7)__jpeg.png,0,0,Bacterial Red disease,0.783,True
+Bacterial Red disease,Bacterial Red disease (7).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (7)__jpg.png,0,0,Bacterial Red disease,0.7978,True
+Bacterial Red disease,Bacterial Red disease (70).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (70)__jpg.png,0,6,Viral diseases White tail disease,0.6314,False
+Bacterial Red disease,Bacterial Red disease (71).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (71)__jpg.png,0,5,Parasitic diseases,0.4468,False
+Bacterial Red disease,Bacterial Red disease (72).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (72)__jpg.png,0,0,Bacterial Red disease,0.7681,True
+Bacterial Red disease,Bacterial Red disease (73).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (73)__jpg.png,0,0,Bacterial Red disease,0.5475,True
+Bacterial Red disease,Bacterial Red disease (74).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (74)__jpg.png,0,0,Bacterial Red disease,0.624,True
+Bacterial Red disease,Bacterial Red disease (75).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (75)__jpg.png,0,0,Bacterial Red disease,0.8745,True
+Bacterial Red disease,Bacterial Red disease (76).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (76)__jpg.png,0,0,Bacterial Red disease,0.9266,True
+Bacterial Red disease,Bacterial Red disease (77).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (77)__jpg.png,0,0,Bacterial Red disease,0.9111,True
+Bacterial Red disease,Bacterial Red disease (8).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (8)__jpg.png,0,4,Healthy Fish,0.5543,False
+Bacterial Red disease,Bacterial Red disease (8).png,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (8)__png.png,0,0,Bacterial Red disease,0.8192,True
+Bacterial Red disease,Bacterial Red disease (83).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (83)__jpg.png,0,0,Bacterial Red disease,0.5066,True
+Bacterial Red disease,Bacterial Red disease (87).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (87)__jpg.png,0,0,Bacterial Red disease,0.9116,True
+Bacterial Red disease,Bacterial Red disease (9).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (9)__jpg.png,0,0,Bacterial Red disease,0.5812,True
+Bacterial Red disease,Bacterial Red disease (95).jpg,dataset\processed\original\Test\Bacterial Red disease\Bacterial Red disease (95)__jpg.png,0,0,Bacterial Red disease,0.9338,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (1).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (1)__jpeg.png,1,1,Bacterial diseases - Aeromoniasis,0.8422,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (1).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (1)__jpg.png,1,4,Healthy Fish,0.4393,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (1).png,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (1)__png.png,1,3,Fungal diseases Saprolegniasis,0.2187,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (10).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (10)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.2903,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (100).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (100)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9387,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (102).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (102)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8497,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (103).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (103)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8893,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (104).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (104)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.876,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (105).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (105)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.7339,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (106).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (106)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8626,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (107).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (107)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.6629,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (108).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (108)__jpg.png,1,2,Bacterial gill disease,0.5533,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (109).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (109)__jpg.png,1,2,Bacterial gill disease,0.5718,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (11).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (11)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8777,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (110).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (110)__jpg.png,1,2,Bacterial gill disease,0.7636,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (111).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (111)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9483,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (12).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (12)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.692,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (13).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (13)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9159,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (14).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (14)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.6178,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (15).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (15)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.866,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (16).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (16)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9034,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (17).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (17)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8155,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (18).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (18)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9157,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (19).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (19)__jpg.png,1,2,Bacterial gill disease,0.6972,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (2).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (2)__jpeg.png,1,1,Bacterial diseases - Aeromoniasis,0.3594,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (2).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (2)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.905,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (2).png,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (2)__png.png,1,4,Healthy Fish,0.5554,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (20).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (20)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9429,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (21).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (21)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8782,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (22).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (22)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9195,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (23).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (23)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8163,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (24).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (24)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9076,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (25).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (25)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.7738,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (26).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (26)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8442,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (27).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (27)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.4687,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (28).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (28)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.834,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (29).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (29)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9212,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (3).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (3)__jpeg.png,1,3,Fungal diseases Saprolegniasis,0.2467,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (3).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (3)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8888,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (30).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (30)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9297,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (31).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (31)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8808,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (32).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (32)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9376,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (33).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (33)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9408,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (34).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (34)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9129,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (35).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (35)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9491,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (36).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (36)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.947,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (37).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (37)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9395,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (38).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (38)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.7665,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (39).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (39)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8864,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (4).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (4)__jpeg.png,1,4,Healthy Fish,0.7783,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (4).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (4)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9394,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (40).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (40)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9367,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (41).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (41)__jpg.png,1,6,Viral diseases White tail disease,0.3237,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (42).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (42)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.4178,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (43).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (43)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.6894,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (44).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (44)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.3843,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (45).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (45)__jpg.png,1,3,Fungal diseases Saprolegniasis,0.5207,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (46).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (46)__jpg.png,1,3,Fungal diseases Saprolegniasis,0.4992,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (47).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (47)__jpg.png,1,3,Fungal diseases Saprolegniasis,0.4701,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (48).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (48)__jpg.png,1,3,Fungal diseases Saprolegniasis,0.4046,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (49).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (49)__jpg.png,1,3,Fungal diseases Saprolegniasis,0.4219,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (5).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (5)__jpeg.png,1,1,Bacterial diseases - Aeromoniasis,0.8133,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (5).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (5)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8053,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (50).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (50)__jpg.png,1,6,Viral diseases White tail disease,0.2999,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (51).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (51)__jpg.png,1,3,Fungal diseases Saprolegniasis,0.379,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (52).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (52)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9297,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (53).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (53)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9282,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (54).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (54)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8904,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (55).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (55)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8901,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (56).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (56)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9118,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (57).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (57)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8102,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (58).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (58)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.3114,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (59).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (59)__jpg.png,1,0,Bacterial Red disease,0.3429,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (6).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (6)__jpeg.png,1,1,Bacterial diseases - Aeromoniasis,0.7492,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (6).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (6)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9245,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (61).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (61)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9289,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (62).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (62)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9162,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (63).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (63)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9165,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (64).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (64)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9185,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (65).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (65)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9341,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (66).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (66)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8184,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (67).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (67)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8983,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (68).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (68)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.7077,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (7).jpeg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (7)__jpeg.png,1,2,Bacterial gill disease,0.7391,False
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (7).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (7)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9114,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (77).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (77)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9267,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (78).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (78)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9336,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (79).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (79)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9498,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (8).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (8)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.7064,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (89).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (89)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8204,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (9).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (9)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.7379,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (90).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (90)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8524,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (91).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (91)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8147,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (92).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (92)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8928,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (93).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (93)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.8856,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (94).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (94)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9366,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (95).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (95)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9484,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (96).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (96)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9379,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (97).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (97)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9355,True
+Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (98).jpg,dataset\processed\original\Test\Bacterial diseases - Aeromoniasis\Bacterial diseases - Aeromoniasis (98)__jpg.png,1,1,Bacterial diseases - Aeromoniasis,0.9342,True
+Bacterial gill disease,Bacterial gill disease (1).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (1)__jpeg.png,2,2,Bacterial gill disease,0.9446,True
+Bacterial gill disease,Bacterial gill disease (1).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (1)__jpg.png,2,2,Bacterial gill disease,0.9077,True
+Bacterial gill disease,Bacterial gill disease (1).png,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (1)__png.png,2,5,Parasitic diseases,0.4111,False
+Bacterial gill disease,Bacterial gill disease (10).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (10)__jpeg.png,2,2,Bacterial gill disease,0.8642,True
+Bacterial gill disease,Bacterial gill disease (10).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (10)__jpg.png,2,2,Bacterial gill disease,0.8754,True
+Bacterial gill disease,Bacterial gill disease (100).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (100)__jpg.png,2,2,Bacterial gill disease,0.9037,True
+Bacterial gill disease,Bacterial gill disease (101).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (101)__jpg.png,2,2,Bacterial gill disease,0.8998,True
+Bacterial gill disease,Bacterial gill disease (103).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (103)__jpg.png,2,2,Bacterial gill disease,0.8947,True
+Bacterial gill disease,Bacterial gill disease (104).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (104)__jpg.png,2,2,Bacterial gill disease,0.9084,True
+Bacterial gill disease,Bacterial gill disease (105).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (105)__jpg.png,2,2,Bacterial gill disease,0.9212,True
+Bacterial gill disease,Bacterial gill disease (106).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (106)__jpg.png,2,2,Bacterial gill disease,0.9238,True
+Bacterial gill disease,Bacterial gill disease (107).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (107)__jpg.png,2,2,Bacterial gill disease,0.9115,True
+Bacterial gill disease,Bacterial gill disease (108).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (108)__jpg.png,2,2,Bacterial gill disease,0.9168,True
+Bacterial gill disease,Bacterial gill disease (109).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (109)__jpg.png,2,2,Bacterial gill disease,0.8883,True
+Bacterial gill disease,Bacterial gill disease (11).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (11)__jpeg.png,2,2,Bacterial gill disease,0.918,True
+Bacterial gill disease,Bacterial gill disease (11).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (11)__jpg.png,2,2,Bacterial gill disease,0.6343,True
+Bacterial gill disease,Bacterial gill disease (12).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (12)__jpeg.png,2,3,Fungal diseases Saprolegniasis,0.2201,False
+Bacterial gill disease,Bacterial gill disease (12).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (12)__jpg.png,2,2,Bacterial gill disease,0.9125,True
+Bacterial gill disease,Bacterial gill disease (13).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (13)__jpeg.png,2,2,Bacterial gill disease,0.8441,True
+Bacterial gill disease,Bacterial gill disease (13).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (13)__jpg.png,2,2,Bacterial gill disease,0.7912,True
+Bacterial gill disease,Bacterial gill disease (14).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (14)__jpeg.png,2,2,Bacterial gill disease,0.839,True
+Bacterial gill disease,Bacterial gill disease (14).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (14)__jpg.png,2,2,Bacterial gill disease,0.9195,True
+Bacterial gill disease,Bacterial gill disease (15).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (15)__jpeg.png,2,2,Bacterial gill disease,0.9206,True
+Bacterial gill disease,Bacterial gill disease (15).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (15)__jpg.png,2,2,Bacterial gill disease,0.9273,True
+Bacterial gill disease,Bacterial gill disease (16).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (16)__jpeg.png,2,2,Bacterial gill disease,0.9332,True
+Bacterial gill disease,Bacterial gill disease (16).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (16)__jpg.png,2,2,Bacterial gill disease,0.9293,True
+Bacterial gill disease,Bacterial gill disease (17).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (17)__jpg.png,2,2,Bacterial gill disease,0.9352,True
+Bacterial gill disease,Bacterial gill disease (18).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (18)__jpg.png,2,2,Bacterial gill disease,0.8785,True
+Bacterial gill disease,Bacterial gill disease (19).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (19)__jpg.png,2,2,Bacterial gill disease,0.731,True
+Bacterial gill disease,Bacterial gill disease (2).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (2)__jpeg.png,2,2,Bacterial gill disease,0.9348,True
+Bacterial gill disease,Bacterial gill disease (2).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (2)__jpg.png,2,2,Bacterial gill disease,0.6303,True
+Bacterial gill disease,Bacterial gill disease (2).png,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (2)__png.png,2,2,Bacterial gill disease,0.9162,True
+Bacterial gill disease,Bacterial gill disease (20).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (20)__jpg.png,2,2,Bacterial gill disease,0.8968,True
+Bacterial gill disease,Bacterial gill disease (21).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (21)__jpg.png,2,2,Bacterial gill disease,0.6099,True
+Bacterial gill disease,Bacterial gill disease (22).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (22)__jpg.png,2,2,Bacterial gill disease,0.8676,True
+Bacterial gill disease,Bacterial gill disease (23).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (23)__jpg.png,2,2,Bacterial gill disease,0.9006,True
+Bacterial gill disease,Bacterial gill disease (24).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (24)__jpg.png,2,2,Bacterial gill disease,0.933,True
+Bacterial gill disease,Bacterial gill disease (25).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (25)__jpg.png,2,2,Bacterial gill disease,0.7712,True
+Bacterial gill disease,Bacterial gill disease (26).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (26)__jpg.png,2,2,Bacterial gill disease,0.6632,True
+Bacterial gill disease,Bacterial gill disease (27).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (27)__jpg.png,2,2,Bacterial gill disease,0.9402,True
+Bacterial gill disease,Bacterial gill disease (28).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (28)__jpg.png,2,2,Bacterial gill disease,0.9158,True
+Bacterial gill disease,Bacterial gill disease (29).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (29)__jpg.png,2,2,Bacterial gill disease,0.9163,True
+Bacterial gill disease,Bacterial gill disease (3).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (3)__jpeg.png,2,2,Bacterial gill disease,0.6651,True
+Bacterial gill disease,Bacterial gill disease (3).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (3)__jpg.png,2,2,Bacterial gill disease,0.8406,True
+Bacterial gill disease,Bacterial gill disease (3).png,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (3)__png.png,2,2,Bacterial gill disease,0.7963,True
+Bacterial gill disease,Bacterial gill disease (30).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (30)__jpg.png,2,2,Bacterial gill disease,0.9249,True
+Bacterial gill disease,Bacterial gill disease (31).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (31)__jpg.png,2,2,Bacterial gill disease,0.8925,True
+Bacterial gill disease,Bacterial gill disease (32).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (32)__jpg.png,2,2,Bacterial gill disease,0.8947,True
+Bacterial gill disease,Bacterial gill disease (33).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (33)__jpg.png,2,2,Bacterial gill disease,0.933,True
+Bacterial gill disease,Bacterial gill disease (34).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (34)__jpg.png,2,2,Bacterial gill disease,0.8972,True
+Bacterial gill disease,Bacterial gill disease (35).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (35)__jpg.png,2,2,Bacterial gill disease,0.6659,True
+Bacterial gill disease,Bacterial gill disease (36).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (36)__jpg.png,2,2,Bacterial gill disease,0.8838,True
+Bacterial gill disease,Bacterial gill disease (37).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (37)__jpg.png,2,2,Bacterial gill disease,0.933,True
+Bacterial gill disease,Bacterial gill disease (38).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (38)__jpg.png,2,2,Bacterial gill disease,0.9225,True
+Bacterial gill disease,Bacterial gill disease (39).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (39)__jpg.png,2,2,Bacterial gill disease,0.9226,True
+Bacterial gill disease,Bacterial gill disease (4).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (4)__jpeg.png,2,2,Bacterial gill disease,0.9154,True
+Bacterial gill disease,Bacterial gill disease (4).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (4)__jpg.png,2,2,Bacterial gill disease,0.9198,True
+Bacterial gill disease,Bacterial gill disease (4).png,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (4)__png.png,2,2,Bacterial gill disease,0.2713,True
+Bacterial gill disease,Bacterial gill disease (40).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (40)__jpg.png,2,2,Bacterial gill disease,0.92,True
+Bacterial gill disease,Bacterial gill disease (41).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (41)__jpg.png,2,2,Bacterial gill disease,0.9177,True
+Bacterial gill disease,Bacterial gill disease (42).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (42)__jpg.png,2,5,Parasitic diseases,0.5655,False
+Bacterial gill disease,Bacterial gill disease (43).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (43)__jpg.png,2,0,Bacterial Red disease,0.4794,False
+Bacterial gill disease,Bacterial gill disease (44).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (44)__jpg.png,2,5,Parasitic diseases,0.5791,False
+Bacterial gill disease,Bacterial gill disease (45).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (45)__jpg.png,2,5,Parasitic diseases,0.5217,False
+Bacterial gill disease,Bacterial gill disease (46).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (46)__jpg.png,2,5,Parasitic diseases,0.5853,False
+Bacterial gill disease,Bacterial gill disease (47).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (47)__jpg.png,2,5,Parasitic diseases,0.4281,False
+Bacterial gill disease,Bacterial gill disease (48).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (48)__jpg.png,2,3,Fungal diseases Saprolegniasis,0.9044,False
+Bacterial gill disease,Bacterial gill disease (49).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (49)__jpg.png,2,3,Fungal diseases Saprolegniasis,0.8546,False
+Bacterial gill disease,Bacterial gill disease (5).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (5)__jpeg.png,2,2,Bacterial gill disease,0.8754,True
+Bacterial gill disease,Bacterial gill disease (5).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (5)__jpg.png,2,2,Bacterial gill disease,0.9069,True
+Bacterial gill disease,Bacterial gill disease (5).png,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (5)__png.png,2,2,Bacterial gill disease,0.7862,True
+Bacterial gill disease,Bacterial gill disease (50).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (50)__jpg.png,2,3,Fungal diseases Saprolegniasis,0.8405,False
+Bacterial gill disease,Bacterial gill disease (51).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (51)__jpg.png,2,3,Fungal diseases Saprolegniasis,0.8424,False
+Bacterial gill disease,Bacterial gill disease (52).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (52)__jpg.png,2,2,Bacterial gill disease,0.9042,True
+Bacterial gill disease,Bacterial gill disease (53).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (53)__jpg.png,2,2,Bacterial gill disease,0.9059,True
+Bacterial gill disease,Bacterial gill disease (54).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (54)__jpg.png,2,2,Bacterial gill disease,0.8907,True
+Bacterial gill disease,Bacterial gill disease (55).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (55)__jpg.png,2,2,Bacterial gill disease,0.8599,True
+Bacterial gill disease,Bacterial gill disease (6).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (6)__jpeg.png,2,2,Bacterial gill disease,0.6794,True
+Bacterial gill disease,Bacterial gill disease (6).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (6)__jpg.png,2,2,Bacterial gill disease,0.9174,True
+Bacterial gill disease,Bacterial gill disease (6).png,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (6)__png.png,2,2,Bacterial gill disease,0.8819,True
+Bacterial gill disease,Bacterial gill disease (65).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (65)__jpg.png,2,2,Bacterial gill disease,0.9267,True
+Bacterial gill disease,Bacterial gill disease (66).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (66)__jpg.png,2,2,Bacterial gill disease,0.9257,True
+Bacterial gill disease,Bacterial gill disease (7).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (7)__jpeg.png,2,2,Bacterial gill disease,0.9058,True
+Bacterial gill disease,Bacterial gill disease (7).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (7)__jpg.png,2,2,Bacterial gill disease,0.9292,True
+Bacterial gill disease,Bacterial gill disease (77).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (77)__jpg.png,2,2,Bacterial gill disease,0.9252,True
+Bacterial gill disease,Bacterial gill disease (8).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (8)__jpeg.png,2,2,Bacterial gill disease,0.864,True
+Bacterial gill disease,Bacterial gill disease (8).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (8)__jpg.png,2,2,Bacterial gill disease,0.7604,True
+Bacterial gill disease,Bacterial gill disease (83).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (83)__jpg.png,2,2,Bacterial gill disease,0.9042,True
+Bacterial gill disease,Bacterial gill disease (84).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (84)__jpg.png,2,2,Bacterial gill disease,0.9319,True
+Bacterial gill disease,Bacterial gill disease (86).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (86)__jpg.png,2,2,Bacterial gill disease,0.9098,True
+Bacterial gill disease,Bacterial gill disease (87).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (87)__jpg.png,2,2,Bacterial gill disease,0.9265,True
+Bacterial gill disease,Bacterial gill disease (88).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (88)__jpg.png,2,2,Bacterial gill disease,0.9394,True
+Bacterial gill disease,Bacterial gill disease (9).jpeg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (9)__jpeg.png,2,2,Bacterial gill disease,0.3355,True
+Bacterial gill disease,Bacterial gill disease (9).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (9)__jpg.png,2,4,Healthy Fish,0.4115,False
+Bacterial gill disease,Bacterial gill disease (94).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (94)__jpg.png,2,2,Bacterial gill disease,0.9328,True
+Bacterial gill disease,Bacterial gill disease (95).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (95)__jpg.png,2,2,Bacterial gill disease,0.9301,True
+Bacterial gill disease,Bacterial gill disease (96).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (96)__jpg.png,2,2,Bacterial gill disease,0.8408,True
+Bacterial gill disease,Bacterial gill disease (97).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (97)__jpg.png,2,2,Bacterial gill disease,0.8961,True
+Bacterial gill disease,Bacterial gill disease (98).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (98)__jpg.png,2,2,Bacterial gill disease,0.9177,True
+Bacterial gill disease,Bacterial gill disease (99).jpg,dataset\processed\original\Test\Bacterial gill disease\Bacterial gill disease (99)__jpg.png,2,2,Bacterial gill disease,0.9018,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (1).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (1)__jpeg.png,3,4,Healthy Fish,0.3065,False
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (1).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (1)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.5718,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (1).png,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (1)__png.png,3,3,Fungal diseases Saprolegniasis,0.5407,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (10).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (10)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.9103,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (10).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (10)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4062,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (109).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (109)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8714,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (11).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (11)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.8979,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (11).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (11)__jpg.png,3,4,Healthy Fish,0.6474,False
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (110).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (110)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9113,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (111).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (111)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9245,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (117).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (117)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.3284,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (118).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (118)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8961,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (119).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (119)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7942,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (12).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (12)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4622,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (13).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (13)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7206,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (138).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (138)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.918,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (139).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (139)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8554,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (14).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (14)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.6427,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (140).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (140)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8319,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (15).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (15)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.732,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (152).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (152)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8854,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (16).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (16)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9231,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (17).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (17)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8404,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (175).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (175)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7368,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (176).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (176)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8026,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (18).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (18)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9198,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (181).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (181)__jpg.png,3,1,Bacterial diseases - Aeromoniasis,0.5484,False
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (19).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (19)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9221,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (2).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (2)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.8319,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (2).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (2)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7903,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (2).png,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (2)__png.png,3,3,Fungal diseases Saprolegniasis,0.6718,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (20).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (20)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.911,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (21).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (21)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4487,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (22).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (22)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9183,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (23).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (23)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7585,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (24).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (24)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.598,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (25).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (25)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8209,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (26).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (26)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.83,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (27).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (27)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8599,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (28).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (28)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9048,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (29).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (29)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7455,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (3).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (3)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.9251,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (3).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (3)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9082,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (30).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (30)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9258,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (31).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (31)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7304,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (32).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (32)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.6504,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (33).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (33)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8828,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (34).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (34)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4266,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (35).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (35)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8529,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (36).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (36)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8811,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (37).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (37)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8887,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (38).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (38)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8606,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (39).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (39)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8355,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (4).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (4)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.8056,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (4).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (4)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9114,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (4).png,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (4)__png.png,3,3,Fungal diseases Saprolegniasis,0.9061,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (40).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (40)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.839,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (41).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (41)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4092,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (42).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (42)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7568,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (43).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (43)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9036,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (44).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (44)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8118,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (45).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (45)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.791,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (46).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (46)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8523,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (47).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (47)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4304,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (48).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (48)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7338,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (49).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (49)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8231,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (5).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (5)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.9026,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (5).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (5)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.905,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (50).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (50)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8551,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (51).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (51)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.6027,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (52).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (52)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.4843,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (53).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (53)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.5488,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (55).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (55)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.5879,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (56).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (56)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.5861,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (57).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (57)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7281,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (59).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (59)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.6164,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (6).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (6)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.9179,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (6).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (6)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7715,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (60).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (60)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7118,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (61).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (61)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7732,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (62).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (62)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9069,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (64).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (64)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8231,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (65).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (65)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7023,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (67).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (67)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8018,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (68).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (68)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7863,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (7).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (7)__jpeg.png,3,2,Bacterial gill disease,0.7329,False
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (7).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (7)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7523,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (70).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (70)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8999,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (71).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (71)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8033,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (73).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (73)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9278,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (75).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (75)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.912,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (76).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (76)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.9069,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (77).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (77)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.7061,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (8).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (8)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.6714,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (8).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (8)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.8726,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (9).jpeg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (9)__jpeg.png,3,3,Fungal diseases Saprolegniasis,0.4841,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (9).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (9)__jpg.png,3,4,Healthy Fish,0.4498,False
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (94).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (94)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.6834,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (95).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (95)__jpg.png,3,3,Fungal diseases Saprolegniasis,0.6331,True
+Fungal diseases Saprolegniasis,Fungal diseases Saprolegniasis (96).jpg,dataset\processed\original\Test\Fungal diseases Saprolegniasis\Fungal diseases Saprolegniasis (96)__jpg.png,3,5,Parasitic diseases,0.4836,False
+Healthy Fish,Healthy Fish (1).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (1)__jpeg.png,4,4,Healthy Fish,0.8846,True
+Healthy Fish,Healthy Fish (1).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (1)__jpg.png,4,4,Healthy Fish,0.8967,True
+Healthy Fish,Healthy Fish (1).png,dataset\processed\original\Test\Healthy Fish\Healthy Fish (1)__png.png,4,4,Healthy Fish,0.8945,True
+Healthy Fish,Healthy Fish (10).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (10)__jpeg.png,4,4,Healthy Fish,0.8899,True
+Healthy Fish,Healthy Fish (10).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (10)__jpg.png,4,4,Healthy Fish,0.881,True
+Healthy Fish,Healthy Fish (109).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (109)__jpg.png,4,4,Healthy Fish,0.8861,True
+Healthy Fish,Healthy Fish (11).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (11)__jpeg.png,4,4,Healthy Fish,0.8802,True
+Healthy Fish,Healthy Fish (11).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (11)__jpg.png,4,4,Healthy Fish,0.8844,True
+Healthy Fish,Healthy Fish (117).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (117)__jpg.png,4,4,Healthy Fish,0.8863,True
+Healthy Fish,Healthy Fish (119).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (119)__jpg.png,4,4,Healthy Fish,0.8876,True
+Healthy Fish,Healthy Fish (12).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (12)__jpeg.png,4,4,Healthy Fish,0.8963,True
+Healthy Fish,Healthy Fish (12).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (12)__jpg.png,4,4,Healthy Fish,0.9056,True
+Healthy Fish,Healthy Fish (120).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (120)__jpg.png,4,4,Healthy Fish,0.8894,True
+Healthy Fish,Healthy Fish (128).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (128)__jpg.png,4,4,Healthy Fish,0.9022,True
+Healthy Fish,Healthy Fish (13).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (13)__jpeg.png,4,4,Healthy Fish,0.8924,True
+Healthy Fish,Healthy Fish (13).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (13)__jpg.png,4,4,Healthy Fish,0.8898,True
+Healthy Fish,Healthy Fish (14).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (14)__jpeg.png,4,4,Healthy Fish,0.8882,True
+Healthy Fish,Healthy Fish (14).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (14)__jpg.png,4,4,Healthy Fish,0.8451,True
+Healthy Fish,Healthy Fish (15).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (15)__jpeg.png,4,4,Healthy Fish,0.8962,True
+Healthy Fish,Healthy Fish (15).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (15)__jpg.png,4,4,Healthy Fish,0.8941,True
+Healthy Fish,Healthy Fish (16).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (16)__jpeg.png,4,4,Healthy Fish,0.8976,True
+Healthy Fish,Healthy Fish (16).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (16)__jpg.png,4,4,Healthy Fish,0.8915,True
+Healthy Fish,Healthy Fish (17).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (17)__jpeg.png,4,4,Healthy Fish,0.8935,True
+Healthy Fish,Healthy Fish (17).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (17)__jpg.png,4,4,Healthy Fish,0.8887,True
+Healthy Fish,Healthy Fish (18).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (18)__jpeg.png,4,4,Healthy Fish,0.883,True
+Healthy Fish,Healthy Fish (18).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (18)__jpg.png,4,4,Healthy Fish,0.8873,True
+Healthy Fish,Healthy Fish (19).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (19)__jpeg.png,4,4,Healthy Fish,0.9138,True
+Healthy Fish,Healthy Fish (19).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (19)__jpg.png,4,4,Healthy Fish,0.8379,True
+Healthy Fish,Healthy Fish (2).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (2)__jpeg.png,4,4,Healthy Fish,0.8934,True
+Healthy Fish,Healthy Fish (2).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (2)__jpg.png,4,4,Healthy Fish,0.8817,True
+Healthy Fish,Healthy Fish (2).png,dataset\processed\original\Test\Healthy Fish\Healthy Fish (2)__png.png,4,4,Healthy Fish,0.8318,True
+Healthy Fish,Healthy Fish (20).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (20)__jpg.png,4,4,Healthy Fish,0.8664,True
+Healthy Fish,Healthy Fish (21).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (21)__jpg.png,4,4,Healthy Fish,0.8892,True
+Healthy Fish,Healthy Fish (22).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (22)__jpg.png,4,4,Healthy Fish,0.9125,True
+Healthy Fish,Healthy Fish (23).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (23)__jpg.png,4,4,Healthy Fish,0.8869,True
+Healthy Fish,Healthy Fish (24).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (24)__jpg.png,4,4,Healthy Fish,0.8518,True
+Healthy Fish,Healthy Fish (25).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (25)__jpg.png,4,4,Healthy Fish,0.9006,True
+Healthy Fish,Healthy Fish (26).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (26)__jpg.png,4,4,Healthy Fish,0.8789,True
+Healthy Fish,Healthy Fish (27).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (27)__jpg.png,4,4,Healthy Fish,0.8856,True
+Healthy Fish,Healthy Fish (28).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (28)__jpg.png,4,4,Healthy Fish,0.8636,True
+Healthy Fish,Healthy Fish (29).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (29)__jpg.png,4,4,Healthy Fish,0.8866,True
+Healthy Fish,Healthy Fish (3).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (3)__jpeg.png,4,4,Healthy Fish,0.8937,True
+Healthy Fish,Healthy Fish (3).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (3)__jpg.png,4,4,Healthy Fish,0.8386,True
+Healthy Fish,Healthy Fish (3).png,dataset\processed\original\Test\Healthy Fish\Healthy Fish (3)__png.png,4,4,Healthy Fish,0.8961,True
+Healthy Fish,Healthy Fish (30).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (30)__jpg.png,4,4,Healthy Fish,0.8872,True
+Healthy Fish,Healthy Fish (31).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (31)__jpg.png,4,4,Healthy Fish,0.8733,True
+Healthy Fish,Healthy Fish (32).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (32)__jpg.png,4,1,Bacterial diseases - Aeromoniasis,0.513,False
+Healthy Fish,Healthy Fish (36).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (36)__jpg.png,4,6,Viral diseases White tail disease,0.3395,False
+Healthy Fish,Healthy Fish (37).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (37)__jpg.png,4,5,Parasitic diseases,0.5296,False
+Healthy Fish,Healthy Fish (38).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (38)__jpg.png,4,4,Healthy Fish,0.8695,True
+Healthy Fish,Healthy Fish (39).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (39)__jpg.png,4,4,Healthy Fish,0.783,True
+Healthy Fish,Healthy Fish (4).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (4)__jpeg.png,4,4,Healthy Fish,0.8816,True
+Healthy Fish,Healthy Fish (4).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (4)__jpg.png,4,4,Healthy Fish,0.8465,True
+Healthy Fish,Healthy Fish (4).png,dataset\processed\original\Test\Healthy Fish\Healthy Fish (4)__png.png,4,4,Healthy Fish,0.8792,True
+Healthy Fish,Healthy Fish (40).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (40)__jpg.png,4,4,Healthy Fish,0.7762,True
+Healthy Fish,Healthy Fish (41).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (41)__jpg.png,4,4,Healthy Fish,0.8852,True
+Healthy Fish,Healthy Fish (42).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (42)__jpg.png,4,4,Healthy Fish,0.8903,True
+Healthy Fish,Healthy Fish (43).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (43)__jpg.png,4,4,Healthy Fish,0.8468,True
+Healthy Fish,Healthy Fish (44).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (44)__jpg.png,4,4,Healthy Fish,0.9094,True
+Healthy Fish,Healthy Fish (45).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (45)__jpg.png,4,4,Healthy Fish,0.8894,True
+Healthy Fish,Healthy Fish (46).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (46)__jpg.png,4,4,Healthy Fish,0.8821,True
+Healthy Fish,Healthy Fish (49).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (49)__jpg.png,4,4,Healthy Fish,0.8865,True
+Healthy Fish,Healthy Fish (5).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (5)__jpeg.png,4,4,Healthy Fish,0.8899,True
+Healthy Fish,Healthy Fish (5).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (5)__jpg.png,4,4,Healthy Fish,0.8941,True
+Healthy Fish,Healthy Fish (50).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (50)__jpg.png,4,4,Healthy Fish,0.8594,True
+Healthy Fish,Healthy Fish (51).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (51)__jpg.png,4,4,Healthy Fish,0.7951,True
+Healthy Fish,Healthy Fish (52).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (52)__jpg.png,4,4,Healthy Fish,0.8882,True
+Healthy Fish,Healthy Fish (53).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (53)__jpg.png,4,4,Healthy Fish,0.8908,True
+Healthy Fish,Healthy Fish (54).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (54)__jpg.png,4,4,Healthy Fish,0.8924,True
+Healthy Fish,Healthy Fish (55).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (55)__jpg.png,4,4,Healthy Fish,0.8933,True
+Healthy Fish,Healthy Fish (56).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (56)__jpg.png,4,4,Healthy Fish,0.8264,True
+Healthy Fish,Healthy Fish (57).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (57)__jpg.png,4,4,Healthy Fish,0.9006,True
+Healthy Fish,Healthy Fish (58).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (58)__jpg.png,4,4,Healthy Fish,0.8215,True
+Healthy Fish,Healthy Fish (6).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (6)__jpeg.png,4,4,Healthy Fish,0.8997,True
+Healthy Fish,Healthy Fish (6).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (6)__jpg.png,4,4,Healthy Fish,0.8489,True
+Healthy Fish,Healthy Fish (6).png,dataset\processed\original\Test\Healthy Fish\Healthy Fish (6)__png.png,4,4,Healthy Fish,0.8618,True
+Healthy Fish,Healthy Fish (60).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (60)__jpg.png,4,4,Healthy Fish,0.883,True
+Healthy Fish,Healthy Fish (61).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (61)__jpg.png,4,0,Bacterial Red disease,0.3287,False
+Healthy Fish,Healthy Fish (62).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (62)__jpg.png,4,4,Healthy Fish,0.8925,True
+Healthy Fish,Healthy Fish (63).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (63)__jpg.png,4,4,Healthy Fish,0.8932,True
+Healthy Fish,Healthy Fish (64).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (64)__jpg.png,4,4,Healthy Fish,0.8877,True
+Healthy Fish,Healthy Fish (66).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (66)__jpg.png,4,4,Healthy Fish,0.8971,True
+Healthy Fish,Healthy Fish (67).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (67)__jpg.png,4,4,Healthy Fish,0.8842,True
+Healthy Fish,Healthy Fish (7).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (7)__jpeg.png,4,4,Healthy Fish,0.8863,True
+Healthy Fish,Healthy Fish (7).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (7)__jpg.png,4,4,Healthy Fish,0.8778,True
+Healthy Fish,Healthy Fish (73).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (73)__jpg.png,4,4,Healthy Fish,0.879,True
+Healthy Fish,Healthy Fish (74).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (74)__jpg.png,4,4,Healthy Fish,0.8976,True
+Healthy Fish,Healthy Fish (75).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (75)__jpg.png,4,4,Healthy Fish,0.8764,True
+Healthy Fish,Healthy Fish (76).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (76)__jpg.png,4,4,Healthy Fish,0.8842,True
+Healthy Fish,Healthy Fish (77).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (77)__jpg.png,4,4,Healthy Fish,0.8821,True
+Healthy Fish,Healthy Fish (78).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (78)__jpg.png,4,4,Healthy Fish,0.8639,True
+Healthy Fish,Healthy Fish (8).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (8)__jpeg.png,4,4,Healthy Fish,0.8934,True
+Healthy Fish,Healthy Fish (8).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (8)__jpg.png,4,4,Healthy Fish,0.8972,True
+Healthy Fish,Healthy Fish (84).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (84)__jpg.png,4,4,Healthy Fish,0.8411,True
+Healthy Fish,Healthy Fish (85).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (85)__jpg.png,4,4,Healthy Fish,0.8813,True
+Healthy Fish,Healthy Fish (86).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (86)__jpg.png,4,4,Healthy Fish,0.8419,True
+Healthy Fish,Healthy Fish (87).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (87)__jpg.png,4,4,Healthy Fish,0.8995,True
+Healthy Fish,Healthy Fish (9).jpeg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (9)__jpeg.png,4,4,Healthy Fish,0.8854,True
+Healthy Fish,Healthy Fish (9).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (9)__jpg.png,4,4,Healthy Fish,0.8097,True
+Healthy Fish,Healthy Fish (95).jpg,dataset\processed\original\Test\Healthy Fish\Healthy Fish (95)__jpg.png,4,4,Healthy Fish,0.8883,True
+Parasitic diseases,Parasitic diseases (1).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (1)__jpeg.png,5,5,Parasitic diseases,0.8153,True
+Parasitic diseases,Parasitic diseases (1).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (1)__jpg.png,5,5,Parasitic diseases,0.2397,True
+Parasitic diseases,Parasitic diseases (1).png,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (1)__png.png,5,6,Viral diseases White tail disease,0.3752,False
+Parasitic diseases,Parasitic diseases (10).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (10)__jpg.png,5,5,Parasitic diseases,0.503,True
+Parasitic diseases,Parasitic diseases (100).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (100)__jpg.png,5,5,Parasitic diseases,0.8278,True
+Parasitic diseases,Parasitic diseases (11).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (11)__jpg.png,5,5,Parasitic diseases,0.524,True
+Parasitic diseases,Parasitic diseases (110).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (110)__jpg.png,5,5,Parasitic diseases,0.9067,True
+Parasitic diseases,Parasitic diseases (12).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (12)__jpg.png,5,4,Healthy Fish,0.4091,False
+Parasitic diseases,Parasitic diseases (13).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (13)__jpg.png,5,0,Bacterial Red disease,0.2939,False
+Parasitic diseases,Parasitic diseases (14).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (14)__jpg.png,5,5,Parasitic diseases,0.7378,True
+Parasitic diseases,Parasitic diseases (144).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (144)__jpg.png,5,5,Parasitic diseases,0.894,True
+Parasitic diseases,Parasitic diseases (15).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (15)__jpg.png,5,5,Parasitic diseases,0.8751,True
+Parasitic diseases,Parasitic diseases (154).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (154)__jpg.png,5,5,Parasitic diseases,0.8832,True
+Parasitic diseases,Parasitic diseases (155).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (155)__jpg.png,5,5,Parasitic diseases,0.795,True
+Parasitic diseases,Parasitic diseases (16).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (16)__jpg.png,5,5,Parasitic diseases,0.7962,True
+Parasitic diseases,Parasitic diseases (165).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (165)__jpg.png,5,5,Parasitic diseases,0.8387,True
+Parasitic diseases,Parasitic diseases (166).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (166)__jpg.png,5,5,Parasitic diseases,0.8462,True
+Parasitic diseases,Parasitic diseases (17).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (17)__jpg.png,5,5,Parasitic diseases,0.5616,True
+Parasitic diseases,Parasitic diseases (18).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (18)__jpg.png,5,5,Parasitic diseases,0.8701,True
+Parasitic diseases,Parasitic diseases (19).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (19)__jpg.png,5,5,Parasitic diseases,0.8614,True
+Parasitic diseases,Parasitic diseases (2).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (2)__jpeg.png,5,5,Parasitic diseases,0.4444,True
+Parasitic diseases,Parasitic diseases (2).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (2)__jpg.png,5,5,Parasitic diseases,0.7949,True
+Parasitic diseases,Parasitic diseases (20).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (20)__jpg.png,5,5,Parasitic diseases,0.8177,True
+Parasitic diseases,Parasitic diseases (21).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (21)__jpg.png,5,5,Parasitic diseases,0.8687,True
+Parasitic diseases,Parasitic diseases (22).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (22)__jpg.png,5,5,Parasitic diseases,0.3536,True
+Parasitic diseases,Parasitic diseases (23).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (23)__jpg.png,5,5,Parasitic diseases,0.8293,True
+Parasitic diseases,Parasitic diseases (24).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (24)__jpg.png,5,5,Parasitic diseases,0.779,True
+Parasitic diseases,Parasitic diseases (25).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (25)__jpg.png,5,5,Parasitic diseases,0.5526,True
+Parasitic diseases,Parasitic diseases (26).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (26)__jpg.png,5,5,Parasitic diseases,0.7845,True
+Parasitic diseases,Parasitic diseases (27).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (27)__jpg.png,5,5,Parasitic diseases,0.8979,True
+Parasitic diseases,Parasitic diseases (28).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (28)__jpg.png,5,5,Parasitic diseases,0.8559,True
+Parasitic diseases,Parasitic diseases (3).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (3)__jpeg.png,5,4,Healthy Fish,0.5359,False
+Parasitic diseases,Parasitic diseases (3).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (3)__jpg.png,5,5,Parasitic diseases,0.7422,True
+Parasitic diseases,Parasitic diseases (3).png,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (3)__png.png,5,5,Parasitic diseases,0.8175,True
+Parasitic diseases,Parasitic diseases (30).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (30)__jpg.png,5,5,Parasitic diseases,0.3113,True
+Parasitic diseases,Parasitic diseases (31).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (31)__jpg.png,5,5,Parasitic diseases,0.3615,True
+Parasitic diseases,Parasitic diseases (32).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (32)__jpg.png,5,5,Parasitic diseases,0.4284,True
+Parasitic diseases,Parasitic diseases (33).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (33)__jpg.png,5,5,Parasitic diseases,0.2789,True
+Parasitic diseases,Parasitic diseases (34).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (34)__jpg.png,5,6,Viral diseases White tail disease,0.4533,False
+Parasitic diseases,Parasitic diseases (35).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (35)__jpg.png,5,6,Viral diseases White tail disease,0.4887,False
+Parasitic diseases,Parasitic diseases (36).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (36)__jpg.png,5,6,Viral diseases White tail disease,0.4016,False
+Parasitic diseases,Parasitic diseases (37).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (37)__jpg.png,5,6,Viral diseases White tail disease,0.4789,False
+Parasitic diseases,Parasitic diseases (38).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (38)__jpg.png,5,6,Viral diseases White tail disease,0.4686,False
+Parasitic diseases,Parasitic diseases (39).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (39)__jpg.png,5,6,Viral diseases White tail disease,0.3949,False
+Parasitic diseases,Parasitic diseases (4).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (4)__jpeg.png,5,5,Parasitic diseases,0.4444,True
+Parasitic diseases,Parasitic diseases (4).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (4)__jpg.png,5,5,Parasitic diseases,0.8745,True
+Parasitic diseases,Parasitic diseases (40).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (40)__jpg.png,5,6,Viral diseases White tail disease,0.4547,False
+Parasitic diseases,Parasitic diseases (41).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (41)__jpg.png,5,4,Healthy Fish,0.3692,False
+Parasitic diseases,Parasitic diseases (42).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (42)__jpg.png,5,4,Healthy Fish,0.4289,False
+Parasitic diseases,Parasitic diseases (43).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (43)__jpg.png,5,4,Healthy Fish,0.4559,False
+Parasitic diseases,Parasitic diseases (44).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (44)__jpg.png,5,4,Healthy Fish,0.5126,False
+Parasitic diseases,Parasitic diseases (45).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (45)__jpg.png,5,3,Fungal diseases Saprolegniasis,0.248,False
+Parasitic diseases,Parasitic diseases (46).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (46)__jpg.png,5,4,Healthy Fish,0.53,False
+Parasitic diseases,Parasitic diseases (47).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (47)__jpg.png,5,5,Parasitic diseases,0.6261,True
+Parasitic diseases,Parasitic diseases (48).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (48)__jpg.png,5,5,Parasitic diseases,0.4445,True
+Parasitic diseases,Parasitic diseases (49).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (49)__jpg.png,5,5,Parasitic diseases,0.557,True
+Parasitic diseases,Parasitic diseases (5).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (5)__jpeg.png,5,5,Parasitic diseases,0.5435,True
+Parasitic diseases,Parasitic diseases (5).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (5)__jpg.png,5,5,Parasitic diseases,0.7924,True
+Parasitic diseases,Parasitic diseases (50).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (50)__jpg.png,5,5,Parasitic diseases,0.6909,True
+Parasitic diseases,Parasitic diseases (51).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (51)__jpg.png,5,5,Parasitic diseases,0.5763,True
+Parasitic diseases,Parasitic diseases (52).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (52)__jpg.png,5,5,Parasitic diseases,0.3959,True
+Parasitic diseases,Parasitic diseases (53).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (53)__jpg.png,5,5,Parasitic diseases,0.7086,True
+Parasitic diseases,Parasitic diseases (54).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (54)__jpg.png,5,3,Fungal diseases Saprolegniasis,0.2834,False
+Parasitic diseases,Parasitic diseases (55).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (55)__jpg.png,5,5,Parasitic diseases,0.4329,True
+Parasitic diseases,Parasitic diseases (56).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (56)__jpg.png,5,6,Viral diseases White tail disease,0.4353,False
+Parasitic diseases,Parasitic diseases (57).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (57)__jpg.png,5,5,Parasitic diseases,0.4273,True
+Parasitic diseases,Parasitic diseases (58).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (58)__jpg.png,5,6,Viral diseases White tail disease,0.282,False
+Parasitic diseases,Parasitic diseases (59).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (59)__jpg.png,5,5,Parasitic diseases,0.3814,True
+Parasitic diseases,Parasitic diseases (6).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (6)__jpeg.png,5,5,Parasitic diseases,0.5505,True
+Parasitic diseases,Parasitic diseases (6).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (6)__jpg.png,5,5,Parasitic diseases,0.8739,True
+Parasitic diseases,Parasitic diseases (60).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (60)__jpg.png,5,5,Parasitic diseases,0.4211,True
+Parasitic diseases,Parasitic diseases (61).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (61)__jpg.png,5,5,Parasitic diseases,0.4296,True
+Parasitic diseases,Parasitic diseases (62).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (62)__jpg.png,5,5,Parasitic diseases,0.5069,True
+Parasitic diseases,Parasitic diseases (63).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (63)__jpg.png,5,5,Parasitic diseases,0.6393,True
+Parasitic diseases,Parasitic diseases (64).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (64)__jpg.png,5,5,Parasitic diseases,0.3814,True
+Parasitic diseases,Parasitic diseases (65).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (65)__jpg.png,5,5,Parasitic diseases,0.4834,True
+Parasitic diseases,Parasitic diseases (66).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (66)__jpg.png,5,5,Parasitic diseases,0.4351,True
+Parasitic diseases,Parasitic diseases (67).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (67)__jpg.png,5,5,Parasitic diseases,0.5978,True
+Parasitic diseases,Parasitic diseases (68).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (68)__jpg.png,5,0,Bacterial Red disease,0.5257,False
+Parasitic diseases,Parasitic diseases (69).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (69)__jpg.png,5,0,Bacterial Red disease,0.3211,False
+Parasitic diseases,Parasitic diseases (7).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (7)__jpeg.png,5,4,Healthy Fish,0.5821,False
+Parasitic diseases,Parasitic diseases (7).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (7)__jpg.png,5,5,Parasitic diseases,0.2929,True
+Parasitic diseases,Parasitic diseases (70).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (70)__jpg.png,5,0,Bacterial Red disease,0.4081,False
+Parasitic diseases,Parasitic diseases (71).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (71)__jpg.png,5,0,Bacterial Red disease,0.4988,False
+Parasitic diseases,Parasitic diseases (72).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (72)__jpg.png,5,0,Bacterial Red disease,0.3419,False
+Parasitic diseases,Parasitic diseases (73).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (73)__jpg.png,5,0,Bacterial Red disease,0.298,False
+Parasitic diseases,Parasitic diseases (74).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (74)__jpg.png,5,0,Bacterial Red disease,0.5166,False
+Parasitic diseases,Parasitic diseases (75).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (75)__jpg.png,5,5,Parasitic diseases,0.8782,True
+Parasitic diseases,Parasitic diseases (76).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (76)__jpg.png,5,5,Parasitic diseases,0.8567,True
+Parasitic diseases,Parasitic diseases (77).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (77)__jpg.png,5,5,Parasitic diseases,0.8858,True
+Parasitic diseases,Parasitic diseases (78).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (78)__jpg.png,5,5,Parasitic diseases,0.8854,True
+Parasitic diseases,Parasitic diseases (79).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (79)__jpg.png,5,5,Parasitic diseases,0.8583,True
+Parasitic diseases,Parasitic diseases (8).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (8)__jpeg.png,5,5,Parasitic diseases,0.733,True
+Parasitic diseases,Parasitic diseases (8).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (8)__jpg.png,5,5,Parasitic diseases,0.83,True
+Parasitic diseases,Parasitic diseases (81).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (81)__jpg.png,5,5,Parasitic diseases,0.5608,True
+Parasitic diseases,Parasitic diseases (88).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (88)__jpg.png,5,5,Parasitic diseases,0.904,True
+Parasitic diseases,Parasitic diseases (89).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (89)__jpg.png,5,5,Parasitic diseases,0.912,True
+Parasitic diseases,Parasitic diseases (9).jpeg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (9)__jpeg.png,5,5,Parasitic diseases,0.7065,True
+Parasitic diseases,Parasitic diseases (9).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (9)__jpg.png,5,4,Healthy Fish,0.7785,False
+Parasitic diseases,Parasitic diseases (99).jpg,dataset\processed\original\Test\Parasitic diseases\Parasitic diseases (99)__jpg.png,5,5,Parasitic diseases,0.737,True
+Viral diseases White tail disease,Viral diseases White tail disease (1).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (1)__jpeg.png,6,1,Bacterial diseases - Aeromoniasis,0.2822,False
+Viral diseases White tail disease,Viral diseases White tail disease (1).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (1)__jpg.png,6,6,Viral diseases White tail disease,0.4556,True
+Viral diseases White tail disease,Viral diseases White tail disease (1).png,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (1)__png.png,6,6,Viral diseases White tail disease,0.6281,True
+Viral diseases White tail disease,Viral diseases White tail disease (1).webp,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (1)__webp.png,6,6,Viral diseases White tail disease,0.8238,True
+Viral diseases White tail disease,Viral diseases White tail disease (10).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (10)__jpeg.png,6,6,Viral diseases White tail disease,0.803,True
+Viral diseases White tail disease,Viral diseases White tail disease (10).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (10)__jpg.png,6,6,Viral diseases White tail disease,0.3225,True
+Viral diseases White tail disease,Viral diseases White tail disease (104).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (104)__jpg.png,6,6,Viral diseases White tail disease,0.9023,True
+Viral diseases White tail disease,Viral diseases White tail disease (105).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (105)__jpg.png,6,6,Viral diseases White tail disease,0.9329,True
+Viral diseases White tail disease,Viral diseases White tail disease (11).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (11)__jpg.png,6,4,Healthy Fish,0.3634,False
+Viral diseases White tail disease,Viral diseases White tail disease (116).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (116)__jpg.png,6,6,Viral diseases White tail disease,0.916,True
+Viral diseases White tail disease,Viral diseases White tail disease (117).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (117)__jpg.png,6,6,Viral diseases White tail disease,0.9354,True
+Viral diseases White tail disease,Viral diseases White tail disease (118).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (118)__jpg.png,6,6,Viral diseases White tail disease,0.9201,True
+Viral diseases White tail disease,Viral diseases White tail disease (12).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (12)__jpg.png,6,6,Viral diseases White tail disease,0.3045,True
+Viral diseases White tail disease,Viral diseases White tail disease (13).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (13)__jpg.png,6,6,Viral diseases White tail disease,0.7407,True
+Viral diseases White tail disease,Viral diseases White tail disease (14).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (14)__jpg.png,6,4,Healthy Fish,0.8496,False
+Viral diseases White tail disease,Viral diseases White tail disease (15).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (15)__jpg.png,6,6,Viral diseases White tail disease,0.6651,True
+Viral diseases White tail disease,Viral diseases White tail disease (16).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (16)__jpg.png,6,4,Healthy Fish,0.5044,False
+Viral diseases White tail disease,Viral diseases White tail disease (17).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (17)__jpg.png,6,6,Viral diseases White tail disease,0.9055,True
+Viral diseases White tail disease,Viral diseases White tail disease (18).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (18)__jpg.png,6,6,Viral diseases White tail disease,0.7417,True
+Viral diseases White tail disease,Viral diseases White tail disease (19).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (19)__jpg.png,6,6,Viral diseases White tail disease,0.9185,True
+Viral diseases White tail disease,Viral diseases White tail disease (2).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (2)__jpeg.png,6,1,Bacterial diseases - Aeromoniasis,0.8152,False
+Viral diseases White tail disease,Viral diseases White tail disease (2).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (2)__jpg.png,6,6,Viral diseases White tail disease,0.906,True
+Viral diseases White tail disease,Viral diseases White tail disease (2).png,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (2)__png.png,6,6,Viral diseases White tail disease,0.861,True
+Viral diseases White tail disease,Viral diseases White tail disease (2).webp,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (2)__webp.png,6,6,Viral diseases White tail disease,0.9199,True
+Viral diseases White tail disease,Viral diseases White tail disease (20).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (20)__jpg.png,6,6,Viral diseases White tail disease,0.4146,True
+Viral diseases White tail disease,Viral diseases White tail disease (21).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (21)__jpg.png,6,6,Viral diseases White tail disease,0.878,True
+Viral diseases White tail disease,Viral diseases White tail disease (22).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (22)__jpg.png,6,6,Viral diseases White tail disease,0.6116,True
+Viral diseases White tail disease,Viral diseases White tail disease (23).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (23)__jpg.png,6,6,Viral diseases White tail disease,0.7996,True
+Viral diseases White tail disease,Viral diseases White tail disease (24).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (24)__jpg.png,6,6,Viral diseases White tail disease,0.8636,True
+Viral diseases White tail disease,Viral diseases White tail disease (25).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (25)__jpg.png,6,6,Viral diseases White tail disease,0.9256,True
+Viral diseases White tail disease,Viral diseases White tail disease (26).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (26)__jpg.png,6,6,Viral diseases White tail disease,0.7615,True
+Viral diseases White tail disease,Viral diseases White tail disease (27).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (27)__jpg.png,6,6,Viral diseases White tail disease,0.8976,True
+Viral diseases White tail disease,Viral diseases White tail disease (28).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (28)__jpg.png,6,6,Viral diseases White tail disease,0.7492,True
+Viral diseases White tail disease,Viral diseases White tail disease (29).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (29)__jpg.png,6,6,Viral diseases White tail disease,0.7635,True
+Viral diseases White tail disease,Viral diseases White tail disease (3).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (3)__jpeg.png,6,2,Bacterial gill disease,0.3716,False
+Viral diseases White tail disease,Viral diseases White tail disease (3).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (3)__jpg.png,6,6,Viral diseases White tail disease,0.9298,True
+Viral diseases White tail disease,Viral diseases White tail disease (3).png,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (3)__png.png,6,6,Viral diseases White tail disease,0.7564,True
+Viral diseases White tail disease,Viral diseases White tail disease (31).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (31)__jpg.png,6,6,Viral diseases White tail disease,0.7514,True
+Viral diseases White tail disease,Viral diseases White tail disease (32).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (32)__jpg.png,6,6,Viral diseases White tail disease,0.6813,True
+Viral diseases White tail disease,Viral diseases White tail disease (33).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (33)__jpg.png,6,6,Viral diseases White tail disease,0.3824,True
+Viral diseases White tail disease,Viral diseases White tail disease (34).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (34)__jpg.png,6,6,Viral diseases White tail disease,0.7181,True
+Viral diseases White tail disease,Viral diseases White tail disease (35).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (35)__jpg.png,6,6,Viral diseases White tail disease,0.5602,True
+Viral diseases White tail disease,Viral diseases White tail disease (36).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (36)__jpg.png,6,6,Viral diseases White tail disease,0.756,True
+Viral diseases White tail disease,Viral diseases White tail disease (37).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (37)__jpg.png,6,6,Viral diseases White tail disease,0.6458,True
+Viral diseases White tail disease,Viral diseases White tail disease (38).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (38)__jpg.png,6,6,Viral diseases White tail disease,0.7547,True
+Viral diseases White tail disease,Viral diseases White tail disease (39).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (39)__jpg.png,6,6,Viral diseases White tail disease,0.3591,True
+Viral diseases White tail disease,Viral diseases White tail disease (4).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (4)__jpeg.png,6,6,Viral diseases White tail disease,0.5326,True
+Viral diseases White tail disease,Viral diseases White tail disease (4).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (4)__jpg.png,6,6,Viral diseases White tail disease,0.9011,True
+Viral diseases White tail disease,Viral diseases White tail disease (4).webp,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (4)__webp.png,6,5,Parasitic diseases,0.3635,False
+Viral diseases White tail disease,Viral diseases White tail disease (40).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (40)__jpg.png,6,2,Bacterial gill disease,0.3253,False
+Viral diseases White tail disease,Viral diseases White tail disease (41).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (41)__jpg.png,6,6,Viral diseases White tail disease,0.4092,True
+Viral diseases White tail disease,Viral diseases White tail disease (42).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (42)__jpg.png,6,6,Viral diseases White tail disease,0.4733,True
+Viral diseases White tail disease,Viral diseases White tail disease (43).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (43)__jpg.png,6,6,Viral diseases White tail disease,0.4836,True
+Viral diseases White tail disease,Viral diseases White tail disease (44).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (44)__jpg.png,6,6,Viral diseases White tail disease,0.6197,True
+Viral diseases White tail disease,Viral diseases White tail disease (45).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (45)__jpg.png,6,5,Parasitic diseases,0.4868,False
+Viral diseases White tail disease,Viral diseases White tail disease (46).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (46)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.4333,False
+Viral diseases White tail disease,Viral diseases White tail disease (47).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (47)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.3434,False
+Viral diseases White tail disease,Viral diseases White tail disease (48).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (48)__jpg.png,6,6,Viral diseases White tail disease,0.3055,True
+Viral diseases White tail disease,Viral diseases White tail disease (49).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (49)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.5744,False
+Viral diseases White tail disease,Viral diseases White tail disease (5).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (5)__jpeg.png,6,6,Viral diseases White tail disease,0.7701,True
+Viral diseases White tail disease,Viral diseases White tail disease (5).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (5)__jpg.png,6,6,Viral diseases White tail disease,0.8838,True
+Viral diseases White tail disease,Viral diseases White tail disease (5).png,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (5)__png.png,6,6,Viral diseases White tail disease,0.9334,True
+Viral diseases White tail disease,Viral diseases White tail disease (50).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (50)__jpg.png,6,0,Bacterial Red disease,0.2679,False
+Viral diseases White tail disease,Viral diseases White tail disease (51).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (51)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.4225,False
+Viral diseases White tail disease,Viral diseases White tail disease (52).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (52)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.5459,False
+Viral diseases White tail disease,Viral diseases White tail disease (53).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (53)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.7576,False
+Viral diseases White tail disease,Viral diseases White tail disease (54).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (54)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.755,False
+Viral diseases White tail disease,Viral diseases White tail disease (55).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (55)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.7969,False
+Viral diseases White tail disease,Viral diseases White tail disease (56).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (56)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.6891,False
+Viral diseases White tail disease,Viral diseases White tail disease (57).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (57)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.5293,False
+Viral diseases White tail disease,Viral diseases White tail disease (58).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (58)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.3586,False
+Viral diseases White tail disease,Viral diseases White tail disease (59).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (59)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.5194,False
+Viral diseases White tail disease,Viral diseases White tail disease (6).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (6)__jpeg.png,6,6,Viral diseases White tail disease,0.9288,True
+Viral diseases White tail disease,Viral diseases White tail disease (6).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (6)__jpg.png,6,6,Viral diseases White tail disease,0.8658,True
+Viral diseases White tail disease,Viral diseases White tail disease (60).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (60)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.6554,False
+Viral diseases White tail disease,Viral diseases White tail disease (61).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (61)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.5671,False
+Viral diseases White tail disease,Viral diseases White tail disease (62).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (62)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.2453,False
+Viral diseases White tail disease,Viral diseases White tail disease (63).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (63)__jpg.png,6,3,Fungal diseases Saprolegniasis,0.5336,False
+Viral diseases White tail disease,Viral diseases White tail disease (69).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (69)__jpg.png,6,0,Bacterial Red disease,0.6967,False
+Viral diseases White tail disease,Viral diseases White tail disease (7).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (7)__jpeg.png,6,6,Viral diseases White tail disease,0.6073,True
+Viral diseases White tail disease,Viral diseases White tail disease (7).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (7)__jpg.png,6,6,Viral diseases White tail disease,0.9125,True
+Viral diseases White tail disease,Viral diseases White tail disease (70).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (70)__jpg.png,6,0,Bacterial Red disease,0.3102,False
+Viral diseases White tail disease,Viral diseases White tail disease (71).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (71)__jpg.png,6,0,Bacterial Red disease,0.9166,False
+Viral diseases White tail disease,Viral diseases White tail disease (72).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (72)__jpg.png,6,0,Bacterial Red disease,0.4657,False
+Viral diseases White tail disease,Viral diseases White tail disease (73).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (73)__jpg.png,6,0,Bacterial Red disease,0.5623,False
+Viral diseases White tail disease,Viral diseases White tail disease (74).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (74)__jpg.png,6,0,Bacterial Red disease,0.5437,False
+Viral diseases White tail disease,Viral diseases White tail disease (75).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (75)__jpg.png,6,0,Bacterial Red disease,0.6896,False
+Viral diseases White tail disease,Viral diseases White tail disease (76).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (76)__jpg.png,6,6,Viral diseases White tail disease,0.6008,True
+Viral diseases White tail disease,Viral diseases White tail disease (77).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (77)__jpg.png,6,6,Viral diseases White tail disease,0.6788,True
+Viral diseases White tail disease,Viral diseases White tail disease (78).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (78)__jpg.png,6,6,Viral diseases White tail disease,0.6022,True
+Viral diseases White tail disease,Viral diseases White tail disease (8).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (8)__jpeg.png,6,6,Viral diseases White tail disease,0.8643,True
+Viral diseases White tail disease,Viral diseases White tail disease (8).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (8)__jpg.png,6,6,Viral diseases White tail disease,0.3492,True
+Viral diseases White tail disease,Viral diseases White tail disease (83).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (83)__jpg.png,6,6,Viral diseases White tail disease,0.6927,True
+Viral diseases White tail disease,Viral diseases White tail disease (85).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (85)__jpg.png,6,6,Viral diseases White tail disease,0.7511,True
+Viral diseases White tail disease,Viral diseases White tail disease (86).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (86)__jpg.png,6,6,Viral diseases White tail disease,0.8024,True
+Viral diseases White tail disease,Viral diseases White tail disease (87).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (87)__jpg.png,6,6,Viral diseases White tail disease,0.9136,True
+Viral diseases White tail disease,Viral diseases White tail disease (9).jpeg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (9)__jpeg.png,6,6,Viral diseases White tail disease,0.9047,True
+Viral diseases White tail disease,Viral diseases White tail disease (9).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (9)__jpg.png,6,6,Viral diseases White tail disease,0.4986,True
+Viral diseases White tail disease,Viral diseases White tail disease (91).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (91)__jpg.png,6,6,Viral diseases White tail disease,0.9223,True
+Viral diseases White tail disease,Viral diseases White tail disease (92).jpg,dataset\processed\original\Test\Viral diseases White tail disease\Viral diseases White tail disease (92)__jpg.png,6,6,Viral diseases White tail disease,0.9069,True

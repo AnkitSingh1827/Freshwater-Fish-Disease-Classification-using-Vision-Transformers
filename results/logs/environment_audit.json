@@ -1,0 +1,78 @@
+{
+    "timestamp": "2026-12-02T07:48:29",
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python_executable": "c:\\Users\\ankit\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "project_root": "C:\\Users\\ankit\\Downloads\\Fish_Disease_Classification_GWO_VSCode\\Fish_Disease_Classification_GWO",
+    "device": "cuda",
+    "torch_version": "2.6.0+cu124",
+    "cuda_available": true,
+    "packages": {
+        "numpy": {
+            "installed": true,
+            "version": "2.3.5"
+        },
+        "pandas": {
+            "installed": true,
+            "version": "2.2.3"
+        },
+        "matplotlib": {
+            "installed": true,
+            "version": "3.10.5"
+        },
+        "Pillow": {
+            "installed": true,
+            "version": "12.3.0"
+        },
+        "scikit-learn": {
+            "installed": true,
+            "version": "1.9.0"
+        },
+        "opencv-python": {
+            "installed": true,
+            "version": "5.0.0"
+        },
+        "tqdm": {
+            "installed": true,
+            "version": "4.69.0"
+        },
+        "torchvision": {
+            "installed": true,
+            "version": "0.21.0+cu124"
+        },
+        "timm": {
+            "installed": false,
+            "error": "No module named 'timm'"
+        },
+        "albumentations": {
+            "installed": false,
+            "error": "No module named 'albumentations'"
+        },
+        "seaborn": {
+            "installed": true,
+            "version": "0.13.2"
+        },
+        "jupyter": {
+            "installed": true,
+            "version": "7.6.0"
+        },
+        "ipykernel": {
+            "installed": true,
+            "version": "7.3.0"
+        }
+    },
+    "missing_expected_inputs": [],
+    "config": {
+        "project_name": "Fish_Disease_Classification_GWO",
+        "seed": 42,
+        "image_size": 224,
+        "train_ratio_within_labeled_training_data": 0.85,
+        "validation_ratio_within_labeled_training_data": 0.15,
+        "max_epochs": 100,
+        "early_stopping_patience": 8,
+        "gwo_population": 16,
+        "gwo_iterations": 25,
+        "device": "cuda",
+        "project_root": "C:\\Users\\ankit\\Downloads\\Fish_Disease_Classification_GWO_VSCode\\Fish_Disease_Classification_GWO"
+    }
+}

@@ -1,0 +1,137 @@
+{
+  "model_key": "swin_tiny",
+  "variant": "segmented",
+  "total_params": 27524737,
+  "trainable_params": 27524737,
+  "epochs_completed": 42,
+  "best_epoch": 34,
+  "total_train_time_sec": 733.3691302001243,
+  "val_inference_ms_per_img": 16.660941447250813,
+  "peak_vram_mb": 1686.531584,
+  "best_val_loss": 0.5942262379746688,
+  "val_metrics": {
+    "accuracy": 0.9144736842105263,
+    "macro_precision": 0.9176642198381328,
+    "macro_recall": 0.914935064935065,
+    "macro_f1": 0.9150262660446108,
+    "weighted_f1": 0.9151613234299095,
+    "macro_roc_auc": 0.9892066267066267,
+    "per_class": {
+      "Bacterial Red disease": {
+        "precision": 0.9130434782608695,
+        "recall": 0.9545454545454546,
+        "f1": 0.9333333333333332,
+        "support": 22,
+        "roc_auc": 0.9916083916083916
+      },
+      "Bacterial diseases - Aeromoniasis": {
+        "precision": 0.95,
+        "recall": 0.8636363636363636,
+        "f1": 0.9047619047619048,
+        "support": 22,
+        "roc_auc": 0.9751748251748251
+      },
+      "Bacterial gill disease": {
+        "precision": 1.0,
+        "recall": 0.9545454545454546,
+        "f1": 0.9767441860465117,
+        "support": 22,
+        "roc_auc": 0.9961538461538462
+      },
+      "Fungal diseases Saprolegniasis": {
+        "precision": 0.8636363636363636,
+        "recall": 0.8636363636363636,
+        "f1": 0.8636363636363636,
+        "support": 22,
+        "roc_auc": 0.9895104895104895
+      },
+      "Healthy Fish": {
+        "precision": 0.8636363636363636,
+        "recall": 0.95,
+        "f1": 0.9047619047619048,
+        "support": 20,
+        "roc_auc": 0.9768939393939394
+      },
+      "Parasitic diseases": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523,
+        "support": 22,
+        "roc_auc": 0.9979020979020979
+      },
+      "Viral diseases White tail disease": {
+        "precision": 0.8333333333333334,
+        "recall": 0.9090909090909091,
+        "f1": 0.8695652173913043,
+        "support": 22,
+        "roc_auc": 0.9972027972027973
+      }
+    },
+    "confusion_matrix": [
+      [
+        21,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        19,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        21,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        19,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        20,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        20
+      ]
+    ]
+  },
+  "best_checkpoint": "C:\\Users\\ankit\\Downloads\\Fish_Disease_Classification_GWO_VSCode\\Fish_Disease_Classification_GWO\\results\\checkpoints\\swin_tiny_segmented\\best_model.pt"
+}

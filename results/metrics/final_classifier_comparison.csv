@@ -1,0 +1,6 @@
+Classifier,Family,Val Accuracy,Val Macro-F1,Val Weighted-F1,Val ROC-AUC
+"RandomForestNP (80 trees, depth=6)",RandomForestNP,0.9737,0.974,0.9737,0.9987
+"MLP (192-96, drop=0.45, wd=3e-2)",RegularizedMLP,0.9737,0.9738,0.9738,0.9997
+"MLP (256-128, drop=0.35, wd=1e-2)",RegularizedMLP,0.9737,0.9737,0.9737,0.9996
+"LinearLogisticHead (drop=0.25, wd=2e-2)",LinearLogisticHead,0.9737,0.9737,0.9737,0.9997
+"MLP (128-64, drop=0.30, wd=1e-2)",RegularizedMLP,0.9671,0.9673,0.9672,0.9994

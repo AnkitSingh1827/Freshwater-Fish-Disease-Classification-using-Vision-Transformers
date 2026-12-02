@@ -1,0 +1,4 @@
+model_key,Model,Params (M),Epochs,Best Epoch,Train Time (s),Val Infer (ms/img),Val Accuracy,Val Macro Precision,Val Macro Recall,Val Macro-F1,Val Weighted-F1,Val ROC-AUC
+swin_tiny,Swin-Tiny,27.52,29,21,555.8,15.57,0.9803,0.9808,0.9805,0.9805,0.9803,0.9999
+vit_b16,ViT-B/16,85.8,17,9,474.4,20.66,0.9737,0.9749,0.974,0.974,0.9737,0.9979
+deit_small,DeiT-Small,21.67,34,26,477.8,9.79,0.9737,0.9751,0.974,0.974,0.9737,0.9976

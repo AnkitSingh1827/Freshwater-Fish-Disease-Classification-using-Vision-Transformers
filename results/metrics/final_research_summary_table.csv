@@ -1,0 +1,7 @@
+Model,Features,Test Accuracy,Macro Precision,Macro Recall,Macro-F1,Weighted-F1,Macro ROC-AUC,Infer (ms/img)
+ViT-B/16 (End-to-End),End-to-End,0.7729,0.7896,0.7729,0.7641,0.7641,0.9655,14.24
+Swin-Tiny (End-to-End),End-to-End,0.79,0.8105,0.79,0.7901,0.7901,0.9651,10.41
+DeiT-Small (End-to-End),End-to-End,0.7986,0.8074,0.7986,0.7979,0.7979,0.9522,6.33
+Swin-Tiny + BGWO + RegularizedMLP (2-TTA),341/768,0.7943,0.808,0.7943,0.794,0.794,0.9574,15.94
+3-Transformer + BGWO Ensemble (2-TTA),341/768 + Aux,0.8186,0.8279,0.8186,0.8167,0.8167,0.971,67.53
+3-Transformer + BGWO Ensemble (4-TTA Multi-Res),341/768 + Aux,0.8257,0.8318,0.8257,0.8237,0.8237,0.9725,137.11

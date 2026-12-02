@@ -1,0 +1,130 @@
+{
+  "pipeline": "3-Transformer + BGWO Ensemble (4-TTA Multi-Res)",
+  "test_size": 700,
+  "metrics": {
+    "accuracy": 0.8257142857142857,
+    "macro_precision": 0.8318298670129585,
+    "macro_recall": 0.8257142857142857,
+    "macro_f1": 0.8236569276024633,
+    "weighted_f1": 0.8236569276024635,
+    "macro_roc_auc": 0.972545238095238,
+    "per_class": {
+      "Bacterial Red disease": {
+        "precision": 0.8118811881188119,
+        "recall": 0.82,
+        "f1": 0.8159203980099502,
+        "support": 100,
+        "roc_auc": 0.9833666666666666
+      },
+      "Bacterial diseases - Aeromoniasis": {
+        "precision": 0.9,
+        "recall": 0.81,
+        "f1": 0.8526315789473685,
+        "support": 100,
+        "roc_auc": 0.98535
+      },
+      "Bacterial gill disease": {
+        "precision": 0.9157894736842105,
+        "recall": 0.87,
+        "f1": 0.8923076923076922,
+        "support": 100,
+        "roc_auc": 0.9629
+      },
+      "Fungal diseases Saprolegniasis": {
+        "precision": 0.752,
+        "recall": 0.94,
+        "f1": 0.8355555555555555,
+        "support": 100,
+        "roc_auc": 0.98415
+      },
+      "Healthy Fish": {
+        "precision": 0.7804878048780488,
+        "recall": 0.96,
+        "f1": 0.8609865470852018,
+        "support": 100,
+        "roc_auc": 0.9928166666666667
+      },
+      "Parasitic diseases": {
+        "precision": 0.8554216867469879,
+        "recall": 0.71,
+        "f1": 0.7759562841530054,
+        "support": 100,
+        "roc_auc": 0.9756
+      },
+      "Viral diseases White tail disease": {
+        "precision": 0.8072289156626506,
+        "recall": 0.67,
+        "f1": 0.7322404371584699,
+        "support": 100,
+        "roc_auc": 0.9236333333333333
+      }
+    },
+    "confusion_matrix": [
+      [
+        82,
+        5,
+        0,
+        0,
+        8,
+        2,
+        3
+      ],
+      [
+        1,
+        81,
+        5,
+        8,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        87,
+        5,
+        1,
+        6,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        94,
+        3,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        96,
+        1,
+        1
+      ],
+      [
+        8,
+        0,
+        0,
+        2,
+        9,
+        71,
+        10
+      ],
+      [
+        8,
+        2,
+        2,
+        16,
+        3,
+        2,
+        67
+      ]
+    ]
+  },
+  "mean_confidence": 0.7428364157676697,
+  "total_infer_ms_per_img": 137.11485067424866
+}

@@ -1,0 +1,9 @@
+class_name,Train (85% pool),Val (15% pool),Test (Official Held-Out),Total Used
+Bacterial Red disease,128,22,100,250
+Bacterial diseases - Aeromoniasis,127,22,100,249
+Bacterial gill disease,128,22,100,250
+Fungal diseases Saprolegniasis,128,22,100,250
+Healthy Fish,112,20,100,232
+Parasitic diseases,127,22,100,249
+Viral diseases White tail disease,127,22,100,249
+TOTAL,877,152,700,1729

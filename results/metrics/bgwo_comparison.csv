@@ -1,0 +1,4 @@
+Feature Set,Num Features,Reduction (%),Train 3-Fold CV Macro-F1,Val Probe Macro-F1
+All Original Features,768,0.0,0.9978,0.9675
+BGWO Selected Features,341,55.6,1.0,0.9672
+Random Baseline (10-run mean),341,55.6,0.9985,0.9734

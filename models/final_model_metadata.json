@@ -1,0 +1,42 @@
+{
+  "framework": "3-Transformer + BGWO Ensemble (2-TTA, swin_tiny + vit_b16 + deit_small)",
+  "backbone_key": "swin_tiny",
+  "aux_keys": [
+    "vit_b16",
+    "deit_small"
+  ],
+  "variant": "original",
+  "classifier_family": "RegularizedMLP",
+  "classifier_config": {
+    "name": "MLP (192-96, drop=0.45, wd=3e-2)",
+    "hidden": [
+      192,
+      96
+    ],
+    "drop": 0.45,
+    "wd": 0.03,
+    "lr": 0.0008
+  },
+  "image_size": 224,
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "class_to_idx": {
+    "Bacterial Red disease": 0,
+    "Bacterial diseases - Aeromoniasis": 1,
+    "Bacterial gill disease": 2,
+    "Fungal diseases Saprolegniasis": 3,
+    "Healthy Fish": 4,
+    "Parasitic diseases": 5,
+    "Viral diseases White tail disease": 6
+  },
+  "val_macro_f1": 0.9738165440895471,
+  "val_accuracy": 0.9736842105263158
+}

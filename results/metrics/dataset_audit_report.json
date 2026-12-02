@@ -1,0 +1,38 @@
+{
+  "train_csv_rows": 1747,
+  "train_disk_count": 1750,
+  "test_disk_count": 700,
+  "num_classes": 7,
+  "classes": [
+    "Bacterial Red disease",
+    "Bacterial diseases - Aeromoniasis",
+    "Bacterial gill disease",
+    "Fungal diseases Saprolegniasis",
+    "Healthy Fish",
+    "Parasitic diseases",
+    "Viral diseases White tail disease"
+  ],
+  "corrupt_images": 0,
+  "missing_in_train_csv": [
+    [
+      "Viral diseases White tail disease",
+      "Viral diseases White tail disease (1).webp"
+    ],
+    [
+      "Viral diseases White tail disease",
+      "Viral diseases White tail disease (2).webp"
+    ],
+    [
+      "Viral diseases White tail disease",
+      "Viral diseases White tail disease (4).webp"
+    ]
+  ],
+  "train_imbalance_ratio": 1.0,
+  "is_balanced": true,
+  "specimen_ids_available": false,
+  "train_internal_exact_dups": 3,
+  "test_internal_exact_dups": 2,
+  "test_exact_overlap_with_train": 700,
+  "train_exact_or_neardup_with_test": 721,
+  "leak_free_remaining_train_candidates": 1029
+}
