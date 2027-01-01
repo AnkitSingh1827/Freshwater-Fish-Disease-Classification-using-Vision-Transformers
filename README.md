@@ -1,5 +1,8 @@
 # AquaVision ViT-GWO
 
+> **Reviewer guide:** [Quickstart, evidence and validation](#reviewer-quickstart-and-evaluation-integrity).
+
+
 ## Freshwater Fish Disease Classification using Vision Transformers, Binary Grey Wolf Optimization, Explainability, and a FastAPI Web Application
 
 AquaVision is an end-to-end computer-vision research project for classifying fish images into **seven freshwater disease and health categories**. It combines:
@@ -815,3 +818,32 @@ print(payload["in_features_selected"], payload["in_features_total"])
 - SAM2 segmentation is optional and is not used as the final production classifier representation.
 - Field decisions should include water-quality measurements, clinical examination, microscopy, and laboratory testing where appropriate.
 - Potentially severe categories such as Aeromoniasis, bacterial gill disease, parasites, saprolegniasis, and white tail disease should trigger quarantine and professional aquaculture or veterinary review.
+
+
+## Reviewer quickstart and evaluation integrity
+
+**Review scope:** seven-class fish-image research classifier with a local web application. The original dataset duplicate audit is a critical part of this project. The numbers above are repository-reported, not independently reproduced by this documentation update or a veterinary field validation.
+
+### Reproduce inference and inspect the API
+
+1. Clone the repository and install [requirements.txt](./requirements.txt) in an isolated Python 3.12 environment from the repository root. Verify a compatible PyTorch/CUDA build if using a GPU.
+2. Confirm the 540.60 MB checkpoint listed in [Model Summary](#model-summary) is a real downloaded model artifact, not a Git LFS pointer. Check [models](./models/) for the expected file and metadata. Never load untrusted model checkpoints. Record its checksum and exact commit ID.
+3. Start the direct launcher below (avoids machine-specific Windows launcher paths). Keep this service on localhost for demonstration unless authentication, upload limits and deployment security have been reviewed.
+
+```bash
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Open http://127.0.0.1:8000 and inspect `/api/health`. Test an authorized image with TTA off, then with TTA on, and optionally Grad-CAM++ or SAM2. Record probability vector, latency, model mode, and whether the visualization is available. This verifies interface behavior, not biological diagnosis.
+
+### Research evidence map
+
+| Evidence | Reviewer check |
+| --- | --- |
+| [Split manifests](./dataset/splits/) and [notebooks](./notebooks/) | Re-run the MD5/pHash duplicate audit and verify disjoint grouped training, validation and 700-image test partitions. Preserve dataset provenance, permissions, seed and hashes. |
+| [Embeddings and feature selection](./results/embeddings/) | BGWO and standardization must be derived from training data only; keep the original feature ordering. Compare all-feature and equally sized random baselines, since the README reports the random probe performed better than BGWO on validation. |
+| [Metrics](./results/metrics/) and [predictions](./results/predictions/) | Recompute the final test metrics from matching labels and predictions; report per-class support, macro-F1 and confusion matrix. Do not substitute validation metrics for held-out performance. |
+| [Inference service](./app/) and [model implementation](./src/) | Check 50/25/25 weights, exact four TTA views, 341-feature mask, fitted scaler and class order against model metadata. |
+| Calibration and generalization | Softmax confidence is not calibrated reliability. Report reliability diagrams or calibration errors and evaluate independent fish species, farms, cameras and conditions before field claims. |
+
+Freeze configuration and ensemble/TTA choices before final testing; if comparison of test variants influenced selection, obtain another untouched evaluation set. The large validation-to-test performance gap and class-specific errors should be discussed explicitly alongside the reported 82.37% test macro-F1. Test runs and external dataset evaluations are separate future verification steps, not asserted here.
